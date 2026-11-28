@@ -63,7 +63,7 @@
   },
   "budget": {
     "total": 4000.0,
-    "remaining": 2893.38,
+    "remaining": 2730.27,
     "currency": "USD",
     "updated_at": "2026-11-28"
   },
@@ -94,11 +94,11 @@
   "content_rules": {},
   "stats": {
     "approved": 18,
-    "total_views": 256401,
+    "total_views": 257142,
     "creators": 14,
-    "avg_views": 14244,
-    "avg_payout": 61.48,
-    "updated_at": "2026-11-28T19:16:18.000Z"
+    "avg_views": 14286,
+    "avg_payout": 70.54,
+    "updated_at": "2026-11-28T22:02:19.000Z"
   },
   "references": [
     "https://www.tiktok.com/@buzzify.official/video/7711898828655299870",

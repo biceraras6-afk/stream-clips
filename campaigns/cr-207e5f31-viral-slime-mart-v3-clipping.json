@@ -50,7 +50,7 @@
   },
   "budget": {
     "total": 20000.0,
-    "remaining": 15675.33,
+    "remaining": 13972.79,
     "currency": "USD",
     "updated_at": "2026-11-28"
   },
@@ -80,12 +80,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 178,
-    "total_views": 2998109,
-    "creators": 64,
-    "avg_views": 16843,
-    "avg_payout": 24.3,
-    "updated_at": "2026-11-28T19:18:19.000Z"
+    "approved": 180,
+    "total_views": 3238589,
+    "creators": 65,
+    "avg_views": 17992,
+    "avg_payout": 33.48,
+    "updated_at": "2026-11-28T22:02:19.000Z"
   },
   "references": [
     "https://www.tiktok.com/@sadbabyfinds3/video/7712883596729535757",

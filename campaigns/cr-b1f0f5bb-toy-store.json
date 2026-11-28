@@ -1,0 +1,118 @@
+{
+  "id": "cr-b1f0f5bb-toy-store",
+  "title": "Toy Store 🧸",
+  "url": "https://contentrewards.com/c/campaigns/b1f0f5bb-2b6e-4dad-a816-80e21ef45616",
+  "status": "open",
+  "brand": "BloxClips",
+  "streamer": null,
+  "category": "roblox",
+  "language": null,
+  "description": "Make short videos about Toy Store, an upcoming Roblox horror game, and get viewers to join its Discord.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.5,
+    "min_payout": 1.5,
+    "max_payout_per_clip": 250.0,
+    "min_views": 3000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.5,
+        "min_payout": 1.5,
+        "max_payout_per_clip": 250.0
+      },
+      "instagram": {
+        "rate_per_1k": 0.5,
+        "min_payout": 1.5,
+        "max_payout_per_clip": 250.0
+      },
+      "youtube": {
+        "rate_per_1k": 0.5,
+        "min_payout": 1.5,
+        "max_payout_per_clip": 250.0
+      }
+    },
+    "geo_priced": true
+  },
+  "budget": {
+    "total": 3500.0,
+    "remaining": 3500.0,
+    "currency": "USD",
+    "updated_at": "2026-11-28"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-28",
+  "cr_id": "b1f0f5bb-2b6e-4dad-a816-80e21ef45616",
+  "guidelines": "Only creators whose audience fits (Roblox, horror or game showcase accounts)\nMake it about Toy Store only and say or show the name\nAny style, as long as there are no rants and no off-topic or weird content\nKeep at least a 2% engagement rate\nVideos that are off-topic, don't bring Discord joins or get low engagement won't be accepted",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": true,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "reviewerOnly": [
+      "Only creators whose audience fits (Roblox, horror or game showcase accounts)",
+      "Make it about Toy Store only and say or show the name",
+      "Any style, as long as there are no rants and no off-topic or weird content",
+      "Keep at least a 2% engagement rate",
+      "Videos that are off-topic, don't bring Discord joins or get low engagement won't be accepted"
+    ],
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 1,
+  "launched_at": "2026-11-28T20:28:11.000Z",
+  "brief_hash": "844a150731c6fa87"
+}
