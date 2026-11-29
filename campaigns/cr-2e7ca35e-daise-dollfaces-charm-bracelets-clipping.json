@@ -50,7 +50,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 6933.7,
+    "remaining": 6690.64,
     "currency": "USD",
     "updated_at": "2026-11-29"
   },
@@ -80,17 +80,17 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 364,
-    "total_views": 1515248,
-    "creators": 42,
-    "avg_views": 4163,
-    "avg_payout": 8.42,
-    "updated_at": "2026-11-29T01:38:20.000Z"
+    "approved": 394,
+    "total_views": 1630734,
+    "creators": 44,
+    "avg_views": 4139,
+    "avg_payout": 8.4,
+    "updated_at": "2026-11-29T16:06:19.000Z"
   },
   "references": [
     "https://www.tiktok.com/@unboxingtherapy08/video/7698827552785222933",
-    "https://www.tiktok.com/@mochiimi.w/photo/7698348859021380878",
     "https://www.tiktok.com/@toythemepage/video/7712929919474371861",
+    "https://www.tiktok.com/@mochiimi.w/photo/7698348859021380878",
     "https://www.tiktok.com/@toyzumi_07/photo/7712715423262805269"
   ],
   "locked_references": null,

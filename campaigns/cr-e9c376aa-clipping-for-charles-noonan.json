@@ -1,0 +1,111 @@
+{
+  "id": "cr-e9c376aa-clipping-for-charles-noonan",
+  "title": "Clipping for Charles Noonan",
+  "url": "https://contentrewards.com/c/campaigns/e9c376aa-f0f4-443f-be20-11d4a130c8cc",
+  "status": "open",
+  "brand": "Clipping Mart",
+  "streamer": null,
+  "category": "personal-brand",
+  "language": null,
+  "description": "Charles Noonan is a US-based real estate investor, developer, and entrepreneur specializing in residential and commercial properties. Create engaging short-form clips to showcase his expertise, grow his brand, and reach new audiences.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 5.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 5.05,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 5.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 5.05
+      },
+      "instagram": {
+        "rate_per_1k": 5.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 5.05
+      },
+      "youtube": {
+        "rate_per_1k": 5.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 5.05
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-11-29"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-29",
+  "cr_id": "e9c376aa-f0f4-443f-be20-11d4a130c8cc",
+  "guidelines": "Check Doc for Requirments",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 4,
+  "launched_at": "2026-11-29T13:56:52.000Z",
+  "brief_hash": "6bbf7cc7b1c52b42"
+}

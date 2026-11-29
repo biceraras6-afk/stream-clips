@@ -1,0 +1,81 @@
+{
+  "id": "cr-99f5b3fa-sapphireunique-song-promo-altona-beach",
+  "title": "SapphireUnique (Song Promo) Altona beach",
+  "url": "https://contentrewards.com/c/campaigns/99f5b3fa-3510-4e0f-a959-dbef5f525e1b",
+  "status": "open",
+  "brand": "Clipping Angel - Music Clipping & UGC",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Share your content with Altona Beach Tiktok Sound and get paid for UGC/clipping views.",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.3,
+    "min_payout": 10.0,
+    "max_payout_per_clip": 20.0,
+    "min_views": 33333,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.3,
+        "min_payout": 10.0,
+        "max_payout_per_clip": 20.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-11-29"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-29",
+  "cr_id": "99f5b3fa-3510-4e0f-a959-dbef5f525e1b",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-11-29T16:04:15.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-11-29T12:44:08.000Z",
+  "brief_hash": "32c50c3e826bde9c"
+}
