@@ -68,9 +68,9 @@
   },
   "budget": {
     "total": 8500.0,
-    "remaining": 5033.16,
+    "remaining": 6673.8,
     "currency": "USD",
-    "updated_at": "2026-11-28"
+    "updated_at": "2026-11-29"
   },
   "deadline": null,
   "submission": {
@@ -132,18 +132,17 @@
     }
   },
   "stats": {
-    "approved": 105,
-    "total_views": 1670886,
-    "creators": 25,
-    "avg_views": 15913,
-    "avg_payout": 33.02,
-    "updated_at": "2026-11-28T22:02:15.000Z"
+    "approved": 79,
+    "total_views": 869751,
+    "creators": 19,
+    "avg_views": 11010,
+    "avg_payout": 23.12,
+    "updated_at": "2026-11-29T01:36:21.000Z"
   },
   "references": [
     "https://x.com/intelCDL/status/2124938717420790096",
-    "https://x.com/timmycartel/status/2125091121160159498",
     "https://www.instagram.com/reel/Df-zkEJgNH5/",
-    "https://x.com/faithiologyyy/status/2125518026153865289"
+    "https://www.instagram.com/reel/Df70lyotG3w/"
   ],
   "locked_references": 3,
   "launched_at": "2026-11-11T19:00:34.000Z",
