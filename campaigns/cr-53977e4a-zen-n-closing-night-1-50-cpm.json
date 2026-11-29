@@ -1,0 +1,102 @@
+{
+  "id": "cr-53977e4a-zen-n-closing-night-1-50-cpm",
+  "title": "ZENØN — Closing Night · $1.50 CPM",
+  "url": "https://contentrewards.com/c/campaigns/53977e4a-e003-4c52-b276-f77dfdfd4248",
+  "status": "open",
+  "brand": "ZENØN",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Make an original TikTok with the official Closing Night sound by ZENØN, out now on CHRONOS. Show us how the track fits your style. US-focused creators, application only. $1.50 per 1,000 views, $2 minimum and $100 max per approved video.",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.5,
+    "min_payout": 2.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 1333,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.5,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-11-29"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-29",
+  "cr_id": "53977e4a-e003-4c52-b276-f77dfdfd4248",
+  "guidelines": "$52",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": true,
+    "draftCaptionRequired": true
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "links": [
+        "https://www.tiktok.com/music/CLOSING-NIGHT-7710728200854767617"
+      ],
+      "mustUseProvided": true
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 2,
+  "launched_at": "2026-11-29T16:21:38.000Z",
+  "brief_hash": "25af9110f4000d59"
+}

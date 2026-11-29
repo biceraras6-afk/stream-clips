@@ -54,9 +54,9 @@
   },
   "budget": {
     "total": 5000.0,
-    "remaining": 5000.0,
+    "remaining": 4372.02,
     "currency": "USD",
-    "updated_at": "2026-11-26"
+    "updated_at": "2026-11-29"
   },
   "deadline": null,
   "submission": {
@@ -84,14 +84,23 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 0,
-    "total_views": 0,
-    "creators": 0,
-    "avg_views": null,
-    "avg_payout": null,
-    "updated_at": "2026-11-26T01:38:08.000Z"
+    "approved": 13,
+    "total_views": 384747,
+    "creators": 13,
+    "avg_views": 29596,
+    "avg_payout": 48.31,
+    "updated_at": "2026-11-29T19:18:18.000Z"
   },
-  "references": [],
+  "references": [
+    "https://www.tiktok.com/@leonidaheistclips/video/7712975291794197774",
+    "https://www.youtube.com/watch?v=ZyXXysZi6gE",
+    "https://www.youtube.com/watch?v=_j-0cINJbW8",
+    "https://www.youtube.com/watch?v=eM6kVMpjCn4",
+    "https://www.tiktok.com/@prozyclipz/video/7712549884091550990",
+    "https://www.youtube.com/watch?v=qijjCtLmKQ4",
+    "https://www.youtube.com/watch?v=_LINlexD470",
+    "https://www.youtube.com/watch?v=QnI0Enjx5tU"
+  ],
   "locked_references": null,
   "launched_at": "2026-11-26T01:17:28.000Z",
   "flags": {
