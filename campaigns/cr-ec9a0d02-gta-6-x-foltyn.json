@@ -54,7 +54,7 @@
   },
   "budget": {
     "total": 5000.0,
-    "remaining": 4372.02,
+    "remaining": 4354.69,
     "currency": "USD",
     "updated_at": "2026-11-29"
   },
@@ -85,15 +85,15 @@
   "content_rules": {},
   "stats": {
     "approved": 13,
-    "total_views": 384747,
+    "total_views": 395288,
     "creators": 13,
-    "avg_views": 29596,
-    "avg_payout": 48.31,
-    "updated_at": "2026-11-29T19:18:18.000Z"
+    "avg_views": 30407,
+    "avg_payout": 49.64,
+    "updated_at": "2026-11-29T22:10:19.000Z"
   },
   "references": [
-    "https://www.tiktok.com/@leonidaheistclips/video/7712975291794197774",
     "https://www.youtube.com/watch?v=ZyXXysZi6gE",
+    "https://www.tiktok.com/@leonidaheistclips/video/7712975291794197774",
     "https://www.youtube.com/watch?v=_j-0cINJbW8",
     "https://www.youtube.com/watch?v=eM6kVMpjCn4",
     "https://www.tiktok.com/@prozyclipz/video/7712549884091550990",
