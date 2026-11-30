@@ -68,9 +68,9 @@
   },
   "budget": {
     "total": 8500.0,
-    "remaining": 7517.47,
+    "remaining": 7516.89,
     "currency": "USD",
-    "updated_at": "2026-11-29"
+    "updated_at": "2026-11-30"
   },
   "deadline": null,
   "submission": {
@@ -133,11 +133,11 @@
   },
   "stats": {
     "approved": 68,
-    "total_views": 486330,
+    "total_views": 486739,
     "creators": 18,
-    "avg_views": 7152,
-    "avg_payout": 14.45,
-    "updated_at": "2026-11-29T22:10:15.000Z"
+    "avg_views": 7158,
+    "avg_payout": 14.46,
+    "updated_at": "2026-11-30T01:46:11.000Z"
   },
   "references": [
     "https://x.com/intelCDL/status/2124938717420790096",
