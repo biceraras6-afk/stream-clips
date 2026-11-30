@@ -1,0 +1,111 @@
+{
+  "id": "cr-b6a80c7e-luca-valori-clips",
+  "title": "Luca Valori Clips",
+  "url": "https://contentrewards.com/c/campaigns/b6a80c7e-4e4f-43f5-8608-b5fec002245a",
+  "status": "open",
+  "brand": "Kanz",
+  "streamer": null,
+  "category": "business",
+  "language": null,
+  "description": "Clip for Luca Valori & Earn Money. Let's scale together and win!",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 2.0,
+    "max_payout_per_clip": 50.0,
+    "min_views": 1000,
+    "per_platform": {
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 50.0
+      },
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 50.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 50.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-11-30"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-30",
+  "cr_id": "b6a80c7e-4e4f-43f5-8608-b5fec002245a",
+  "guidelines": "- All videos are subject to rejection if deemed as not up to standards.\n- Use high-energy hooks in the first couple seconds of the video.\n- Hook the viewer in the first 1-2 seconds: start on Luca’s strongest line, not an intro or a pause.\n-One idea per clip, and it should make sense on its own.\n- Proof: 48 hours after posting, send a screen recording of the post's analytics (views, likes and audience countries). No proof, no payout.\n- Real views only: no bought views, bots, view farms or engagement pods. Botted clips are rejected and the account is banned from all our campaigns.\n- Use Luca's real footage and voice only. No AI voices, AI avatars or swapped-in footage.\n- Every video must have a CTA set up with ManyChat. The caption/title must say: Comment “SCALE” to work 1-on-1 with my team, and ManyChat must send everyone who comments the link www.mrvalori.com. If you need help setting it up, contact support.",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": true,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": true,
+    "draftCaptionRequired": true
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 1,
+  "launched_at": "2026-11-28T12:13:37.000Z",
+  "brief_hash": "4465d9bf79d5b8b2"
+}
