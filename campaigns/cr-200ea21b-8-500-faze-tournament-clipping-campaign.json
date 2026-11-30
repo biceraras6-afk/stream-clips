@@ -68,7 +68,7 @@
   },
   "budget": {
     "total": 8500.0,
-    "remaining": 7516.39,
+    "remaining": 7516.2,
     "currency": "USD",
     "updated_at": "2026-11-30"
   },
@@ -133,14 +133,13 @@
   },
   "stats": {
     "approved": 68,
-    "total_views": 486988,
+    "total_views": 487081,
     "creators": 18,
-    "avg_views": 7162,
-    "avg_payout": 14.46,
-    "updated_at": "2026-11-30T04:38:13.000Z"
+    "avg_views": 7163,
+    "avg_payout": 14.47,
+    "updated_at": "2026-11-30T07:58:11.000Z"
   },
   "references": [
-    "https://x.com/intelCDL/status/2124938717420790096",
     "https://www.instagram.com/reel/Df-zkEJgNH5/",
     "https://www.youtube.com/watch?v=RmAnbmOiNr8",
     "https://www.instagram.com/reel/DgFLE1ARYNF/"
