@@ -1,0 +1,87 @@
+{
+  "id": "cr-5c7bdebd-quit-it-quit-smoking-tracker",
+  "title": "Quit It - Quit Smoking Tracker",
+  "url": "https://contentrewards.com/c/campaigns/5c7bdebd-93b8-41f7-a58d-878a0d336bb9",
+  "status": "open",
+  "brand": "Quit It",
+  "streamer": null,
+  "category": "health-wellness",
+  "language": null,
+  "description": "Make a 15 to 40 second vertical video in English for people who smoke. Show what quitting feels like with Quit It beside you: a craving that passed without a cigarette, a nudge that came when you needed it, money that is yours again, a body that is recovering, progress you are proud to share.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.5,
+    "min_payout": 3.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 2000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.5,
+        "min_payout": 3.0,
+        "max_payout_per_clip": 100.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.5,
+        "min_payout": 3.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-11-30"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-30",
+  "cr_id": "5c7bdebd-93b8-41f7-a58d-878a0d336bb9",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": true,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-11-30T14:05:24.000Z",
+  "brief_hash": "810990ebb9c35114"
+}
