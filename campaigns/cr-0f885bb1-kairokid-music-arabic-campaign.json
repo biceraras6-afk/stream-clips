@@ -1,0 +1,83 @@
+{
+  "id": "cr-0f885bb1-kairokid-music-arabic-campaign",
+  "title": "Kairokid Music || Arabic Campaign",
+  "url": "https://contentrewards.com/c/campaigns/0f885bb1-d4fd-4239-a43d-4fcabb55576b",
+  "status": "open",
+  "brand": "EMPWR Clip House",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Official Clipping Campaign for Kairokid's Song, Gheirik Mafish",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.5,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 70.0,
+    "min_views": 2000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.5,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 70.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-11-30"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-30",
+  "cr_id": "0f885bb1-d4fd-4239-a43d-4fcabb55576b",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 1,
+    "total_views": 8,
+    "creators": 1,
+    "avg_views": 8,
+    "avg_payout": 0.0,
+    "updated_at": "2026-11-30T19:26:09.000Z"
+  },
+  "references": [
+    "https://www.tiktok.com/@kemo58865464/video/7714004717981977857"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-11-30T16:24:04.000Z",
+  "brief_hash": "2558d0852f1b70a4"
+}

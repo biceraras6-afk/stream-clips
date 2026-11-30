@@ -68,7 +68,7 @@
   },
   "budget": {
     "total": 8500.0,
-    "remaining": 7515.68,
+    "remaining": 7454.05,
     "currency": "USD",
     "updated_at": "2026-11-30"
   },
@@ -132,17 +132,17 @@
     }
   },
   "stats": {
-    "approved": 68,
-    "total_views": 487438,
-    "creators": 18,
-    "avg_views": 7168,
-    "avg_payout": 14.48,
-    "updated_at": "2026-11-30T16:24:11.000Z"
+    "approved": 72,
+    "total_views": 515473,
+    "creators": 21,
+    "avg_views": 7159,
+    "avg_payout": 14.53,
+    "updated_at": "2026-11-30T19:28:13.000Z"
   },
   "references": [
     "https://www.instagram.com/reel/Df-zkEJgNH5/",
     "https://www.youtube.com/watch?v=RmAnbmOiNr8",
-    "https://www.instagram.com/reel/DgFLE1ARYNF/"
+    "https://x.com/CryptGee24272/status/2126557870351171651"
   ],
   "locked_references": 3,
   "launched_at": "2026-11-11T19:00:34.000Z",
