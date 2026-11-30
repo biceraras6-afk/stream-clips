@@ -5,7 +5,7 @@
   "status": "open",
   "brand": "Winners Club",
   "streamer": null,
-  "category": "gambling",
+  "category": "entertainment",
   "language": "lv",
   "description": "🟡 LVBET Kliping: klipo saturu, krāj skatījumus un pelni par katriem 1000 skatījumiem. Noteikumi pieejami zemāk 👇",
   "source": null,
@@ -50,9 +50,9 @@
   },
   "budget": {
     "total": 1057.93,
-    "remaining": 1057.93,
+    "remaining": 773.46,
     "currency": "USD",
-    "updated_at": "2026-11-24"
+    "updated_at": "2026-11-30"
   },
   "deadline": null,
   "submission": {
@@ -80,17 +80,19 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 4,
-    "total_views": 834,
-    "creators": 2,
-    "avg_views": 208,
-    "avg_payout": 0.0,
-    "updated_at": "2026-11-24T13:36:15.000Z"
+    "approved": 303,
+    "total_views": 340264,
+    "creators": 36,
+    "avg_views": 1123,
+    "avg_payout": 0.94,
+    "updated_at": "2026-11-30T22:26:09.000Z"
   },
   "references": [
-    "https://www.tiktok.com/@supermoments79/video/7711710908589870358",
-    "https://www.tiktok.com/@supermoments79/video/7711710194039786774",
-    "https://www.tiktok.com/@showmenslv/video/7711699323121061142"
+    "https://www.tiktok.com/@latvijasklipotjs/video/7712496254369942806",
+    "https://www.tiktok.com/@lampu_specialists/video/7712141161183366422",
+    "https://www.tiktok.com/@kaskasnekas/video/7712506881222167830",
+    "https://www.tiktok.com/@latvclip/video/7713176536949558550",
+    "https://www.tiktok.com/@supermoments79/video/7711710908589870358"
   ],
   "locked_references": null,
   "launched_at": "2026-11-24T09:43:57.000Z",

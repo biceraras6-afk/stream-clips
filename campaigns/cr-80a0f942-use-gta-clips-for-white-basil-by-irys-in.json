@@ -1,0 +1,99 @@
+{
+  "id": "cr-80a0f942-use-gta-clips-for-white-basil-by-irys-in",
+  "title": "Use GTA Clips for 'White Basil' by Irys in Blue",
+  "url": "https://contentrewards.com/c/campaigns/80a0f942-b2fc-4560-b13b-b3be79e9f108",
+  "status": "open",
+  "brand": "Meldr Clipping",
+  "streamer": null,
+  "category": "gaming",
+  "language": null,
+  "description": "We want clips that show different sides of Lucia, from causing chaos and getting into trouble to looking good, dancing, having fun and enjoying herself.\nKeep the edits fast paced, with quick cuts, smooth transitions and exciting moments that sync perfectly with the beat and match the tracks energy.",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Show different sides of Lucia from causing chaos to having fun",
+      "Keep edits fast paced with quick cuts and smooth transitions",
+      "Sync exciting moments perfectly with the beat and track's energy"
+    ],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 10.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 10000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 10.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-11-30"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-30",
+  "cr_id": "80a0f942-b2fc-4560-b13b-b3be79e9f108",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-11-30T22:22:10.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-11-30T20:25:30.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "a35f71472c0f7719",
+  "enriched": true
+}

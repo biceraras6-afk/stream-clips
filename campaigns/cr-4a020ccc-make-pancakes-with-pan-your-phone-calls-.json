@@ -1,0 +1,111 @@
+{
+  "id": "cr-4a020ccc-make-pancakes-with-pan-your-phone-calls-",
+  "title": "Make pancakes with Pan: your phone calls the flip",
+  "url": "https://contentrewards.com/c/campaigns/4a020ccc-dbc5-40d8-87f3-e5d9c2d58ba7",
+  "status": "open",
+  "brand": "Pan AI",
+  "streamer": null,
+  "category": "mobile-app",
+  "language": null,
+  "description": "Make pancakes in your own kitchen with Pan AI open by the stove. Pan watches the pan through your phone camera and says out loud when to flip: \"Bubbles are popping. Flip it now.\" Talk to Pan with your own voice. Face or hands-only both OK. Original UGC, English, US audience.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 3.0,
+    "min_payout": 6.0,
+    "max_payout_per_clip": 250.0,
+    "min_views": 2000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 3.0,
+        "min_payout": 6.0,
+        "max_payout_per_clip": 250.0
+      },
+      "instagram": {
+        "rate_per_1k": 3.0,
+        "min_payout": 6.0,
+        "max_payout_per_clip": 250.0
+      },
+      "youtube": {
+        "rate_per_1k": 3.0,
+        "min_payout": 6.0,
+        "max_payout_per_clip": 250.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-11-30"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-11-30",
+  "cr_id": "4a020ccc-dbc5-40d8-87f3-e5d9c2d58ba7",
+  "guidelines": "$52",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": true,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": true,
+    "draftCaptionRequired": true
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 3,
+  "launched_at": "2026-11-30T19:11:01.000Z",
+  "brief_hash": "1ea524c382746185"
+}
