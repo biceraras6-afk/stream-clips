@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 10051.5,
-    "remaining": 9136.1,
+    "remaining": 9070.77,
     "currency": "USD",
     "updated_at": "2026-11-30"
   },
@@ -86,12 +86,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 103,
-    "total_views": 534982,
+    "approved": 111,
+    "total_views": 576086,
     "creators": 29,
-    "avg_views": 5194,
-    "avg_payout": 8.89,
-    "updated_at": "2026-11-30T01:46:16.000Z"
+    "avg_views": 5190,
+    "avg_payout": 8.84,
+    "updated_at": "2026-11-30T04:40:16.000Z"
   },
   "references": [
     "https://www.tiktok.com/@bekasi1205/video/7712246775599385862",

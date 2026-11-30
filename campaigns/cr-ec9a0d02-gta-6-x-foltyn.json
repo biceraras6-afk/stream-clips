@@ -54,7 +54,7 @@
   },
   "budget": {
     "total": 5000.0,
-    "remaining": 4336.73,
+    "remaining": 4327.12,
     "currency": "USD",
     "updated_at": "2026-11-30"
   },
@@ -85,11 +85,11 @@
   "content_rules": {},
   "stats": {
     "approved": 13,
-    "total_views": 406202,
+    "total_views": 412051,
     "creators": 13,
-    "avg_views": 31246,
-    "avg_payout": 51.02,
-    "updated_at": "2026-11-30T01:46:19.000Z"
+    "avg_views": 31696,
+    "avg_payout": 51.76,
+    "updated_at": "2026-11-30T04:40:19.000Z"
   },
   "references": [
     "https://www.tiktok.com/@leonidaheistclips/video/7712975291794197774",
