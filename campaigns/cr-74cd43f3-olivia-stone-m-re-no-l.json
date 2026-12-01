@@ -1,0 +1,109 @@
+{
+  "id": "cr-74cd43f3-olivia-stone-m-re-no-l",
+  "title": "Olivia Stone - Mère Noël",
+  "url": "https://contentrewards.com/c/campaigns/74cd43f3-a83c-43f6-93a3-0d715642cca7",
+  "status": "open",
+  "brand": "Curators",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Et si le Père Noël était une femme ? Avec « Mère Noël », Olivia Stone bouscule les traditions avec humour et audace : une chanson de Noël joyeuse et féministe qui met à l'honneur les femmes trop souvent laissées dans l'ombre. Crée ta vidéo sur le son officiel !",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 15.0,
+    "max_payout_per_clip": 200.0,
+    "min_views": 15000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 15.0,
+        "max_payout_per_clip": 200.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 15.0,
+        "max_payout_per_clip": 200.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-01"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-01",
+  "cr_id": "74cd43f3-a83c-43f6-93a3-0d715642cca7",
+  "guidelines": "Accroche dans les 2 premières secondes, idéalement sur le refrain « Oh oh oh, et si le Père Noël était une femme »\nVidéo en français, publiée sur un compte francophone\nUtilise le son officiel « Mère Noël » d'Olivia Stone depuis l'appli, jamais un son réimporté ni enregistré\nTon visage doit apparaître à l'écran\nPas de vidéo générée par IA ni de montage sans visage : elle sera refusée\nMentionne @oliviastone_off (Instagram) ou @oliviastoneoff (TikTok) dans la légende\nIndique « Collaboration commerciale » dès le début de la vidéo et dans la légende\nHumour et bienveillance : aucun contenu qui se moque des femmes ou détourne le message du titre\nVidéo publiée au plus tard le 28 décembre 2026\nUne seule vidéo payée par créateur : si tu en soumets plusieurs, seule la première validée est rémunérée\nPas de vues achetées ni de bots : une vidéo suspecte n'est pas payée",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "links": [
+        "https://www.tiktok.com/music/M%C3%A8re-No%C3%ABl-7707713767711197236",
+        "https://www.instagram.com/reels/audio/2231635057761668/"
+      ],
+      "mustUseProvided": true
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-01T14:28:33.000Z"
+  },
+  "references": [],
+  "locked_references": 1,
+  "launched_at": "2026-12-01T11:18:16.000Z",
+  "brief_hash": "30064a252cddca95"
+}
