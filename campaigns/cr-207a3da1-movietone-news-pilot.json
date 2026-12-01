@@ -72,7 +72,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1129.15,
+    "remaining": 1128.95,
     "currency": "USD",
     "updated_at": "2026-12-01"
   },
@@ -103,18 +103,18 @@
   "content_rules": {},
   "stats": {
     "approved": 590,
-    "total_views": 653544,
+    "total_views": 654280,
     "creators": 225,
-    "avg_views": 1108,
+    "avg_views": 1109,
     "avg_payout": 1.48,
-    "updated_at": "2026-12-01T17:16:42.000Z"
+    "updated_at": "2026-12-01T20:26:38.000Z"
   },
   "references": [
     "https://www.tiktok.com/@realsuperstarclips/video/7710314111648730388",
     "https://www.tiktok.com/@clipnova4200/video/7710001470082616597",
     "https://www.tiktok.com/@skybone444/video/7712735866887703860",
     "https://www.tiktok.com/@jtbegino/video/7711400183346498834",
-    "https://www.tiktok.com/@sj.music89/video/7712688511920508161"
+    "https://www.tiktok.com/@sj.music89/video/7712688526512409857"
   ],
   "locked_references": null,
   "launched_at": "2026-11-11T02:51:08.000Z",

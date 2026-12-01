@@ -1,0 +1,147 @@
+{
+  "id": "cr-e9878bba-changenow-campaign",
+  "title": "ChangeNOW campaign",
+  "url": "https://contentrewards.com/c/campaigns/e9878bba-dba7-476b-997b-67699db59278",
+  "status": "open",
+  "brand": "ChangeNOW",
+  "streamer": "Martin Masser",
+  "category": "crypto",
+  "language": "en",
+  "description": "We'd like to distribute the video of how Martin Masser started with one mystery box and went looking for 2 people willing to make an exchange at TOKEN2049.\n\nThe mission was simple: make the swap happen IRL and see what kind of merch haul we could end up with. Result was intriguing!",
+  "source": {
+    "type": "channel",
+    "urls": [
+      "https://www.youtube.com/@ChangeNOW",
+      "https://www.instagram.com/changenow_io/",
+      "https://x.com/ChangeNOW"
+    ],
+    "permission_quote": "We'd like to distribute the video of how Martin Masser started with one mystery box and went looking for 2 people willing to make an exchange at TOKEN2049."
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": 15,
+    "max_seconds": 40,
+    "aspect": "9:16"
+  },
+  "required_tags": [
+    "@ChangeNOW"
+  ],
+  "hashtags": null,
+  "links": [
+    "https://www.youtube.com/@ChangeNOW",
+    "https://www.instagram.com/changenow_io/",
+    "https://x.com/ChangeNOW"
+  ],
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Use catchy hooks",
+      "Add subtitles within the first 2 seconds",
+      "Keep original context intact",
+      "Credit the original video"
+    ],
+    "dont": [
+      "Misrepresent interactions",
+      "Remove original context"
+    ]
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.5,
+    "min_payout": 6.0,
+    "max_payout_per_clip": 90.0,
+    "min_views": 4000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.5,
+        "min_payout": 6.0,
+        "max_payout_per_clip": 90.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.5,
+        "min_payout": 6.0,
+        "max_payout_per_clip": 90.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.5,
+        "min_payout": 6.0,
+        "max_payout_per_clip": 90.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1500.0,
+    "remaining": 1500.0,
+    "currency": "USD",
+    "updated_at": "2026-12-01"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-01",
+  "cr_id": "e9878bba-dba7-476b-997b-67699db59278",
+  "guidelines": "Create short, engaging clips from ChangeNOW's mystery box challenge at TOKEN2049, where Martin trades mystery boxes for merch with conference attendees.\n\nFocus on funny reactions, unexpected trades, and entertaining interactions.\n\nUse catchy hooks, fast-paced editing, and subtitles to grab attention in the first 2 seconds.\n\nKeep clips around 15-40 seconds, optimized for TikTok, Instagram Reels, and YouTube Shorts.\n\nBuild curiosity and encourage viewers to watch the full video on ChangeNOW's official channels.\n\nTag ChangeNOW and credit the original video in the caption.\n\nKeep the original context intact and don't misrepresent interactions.\n\nChangeNOW social media:\nhttps://www.youtube.com/@ChangeNOW\nhttps://www.instagram.com/changenow_io/\nhttps://x.com/ChangeNOW",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": true,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 2,
+  "launched_at": "2026-12-01T15:55:24.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "7de5773b1528b213",
+  "enriched": true
+}
