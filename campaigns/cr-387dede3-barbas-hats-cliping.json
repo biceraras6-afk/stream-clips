@@ -1,0 +1,111 @@
+{
+  "id": "cr-387dede3-barbas-hats-cliping",
+  "title": "Barbas hats cliping ",
+  "url": "https://contentrewards.com/c/campaigns/387dede3-c5ce-4130-8dee-8758d5a9ec90",
+  "status": "open",
+  "brand": "Barbas hats Clipping",
+  "streamer": null,
+  "category": "lifestyle",
+  "language": null,
+  "description": "Haz clips de barbas de sus colaboraciones , lanzamientos y su vida.\n\n-Barbas debe aparecer el 80% en el clip\n- Mínima duración en cada clip es de 12 segundos\n- Contenido permitido de Lifestyle y Hablando \n- Sube mínimo un 1 clip al día en las 3 redes, puedes publi",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.5,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 10000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.5,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "instagram": {
+        "rate_per_1k": 0.5,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "youtube": {
+        "rate_per_1k": 0.5,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 2500.0,
+    "remaining": 2500.0,
+    "currency": "USD",
+    "updated_at": "2026-12-01"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-01",
+  "cr_id": "387dede3-c5ce-4130-8dee-8758d5a9ec90",
+  "guidelines": "Usar clips buenos con una buena energía.",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": true,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 1,
+  "launched_at": "2026-12-01T16:05:23.000Z",
+  "brief_hash": "c4c9eabea83d200e"
+}

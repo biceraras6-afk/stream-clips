@@ -1,0 +1,138 @@
+{
+  "id": "cr-5ac6b7b0-pixmo-viral-ai-influencer-videos",
+  "title": "Pixmo: Viral AI Influencer Videos",
+  "url": "https://contentrewards.com/c/campaigns/5ac6b7b0-c1bf-4d6c-9415-e650fe8822f1",
+  "status": "open",
+  "brand": "Pixmo",
+  "streamer": "shaxx.ai",
+  "category": "technology",
+  "language": "en",
+  "description": "Make viral videos about Pixmo, the app where you star as your own AI avatar in AI videos and ads. Clip from @shaxx.ai or make your own. Approved creators get 300 free credits + Plus, and 20% of the sales they bring for 3 months. Say \"Pixmo\" out loud, tag @pixmoai, Pixmo link in bio.",
+  "source": {
+    "type": "channel",
+    "urls": [
+      "https://www.instagram.com/shaxx.ai/"
+    ],
+    "permission_quote": "Clip anything from https://www.instagram.com/shaxx.ai/ or make your own videos in Pixmo."
+  },
+  "platforms": [
+    "instagram",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": "9:16"
+  },
+  "required_tags": [
+    "@pixmoai"
+  ],
+  "hashtags": null,
+  "links": [
+    "https://getpixmo.com/clip",
+    "https://getpixmo.com/get"
+  ],
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Say Pixmo out loud in the video",
+      "Tag @pixmoai in the caption",
+      "Put the Pixmo link in your bio",
+      "Use Plus for your videos"
+    ],
+    "dont": [
+      "No YouTube Shorts",
+      "No TikTok"
+    ]
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 5000,
+    "per_platform": {
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-01"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-01",
+  "cr_id": "5ac6b7b0-c1bf-4d6c-9415-e650fe8822f1",
+  "guidelines": "Full creative freedom: make any video you think will go viral, as long as it promotes the Pixmo app and gets people to download it.\nApproved creators get 300 free Pixmo credits with Plus unlocked (our best model, HD 1080p). Use Plus for your videos. After approval we send you a one-time code: sign up at getpixmo.com, then enter it at https://getpixmo.com/clip\nClip anything from https://www.instagram.com/shaxx.ai/ or make your own videos in Pixmo.\nMust: say \"Pixmo\" out loud in the video.\nTag @pixmoai in the caption.\nLink in bio: claim your own Pixmo link at https://getpixmo.com/clip and put it in your bio (it sends iPhone users to the App Store and everyone else to the website). Or use https://getpixmo.com/get\nBonus: with your own link you also earn 20% of every website sale you bring, for their first 3 months.\nCall to action: \"Get Pixmo on the App Store.\"\nWhere: Instagram Reels, or YouTube long-form videos only. No YouTube Shorts and no TikTok.",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": true,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 2,
+  "launched_at": "2026-12-01T16:18:10.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "6aeb7113d5f40172",
+  "enriched": true
+}

@@ -1,0 +1,135 @@
+{
+  "id": "cr-3430f704-iconic-london-clipper-campaign",
+  "title": "Iconic London Clipper Campaign",
+  "url": "https://contentrewards.com/c/campaigns/3430f704-4a9e-41b7-995c-7067c7c6012d",
+  "status": "open",
+  "brand": "Iconic London",
+  "streamer": null,
+  "category": "lifestyle",
+  "language": "en",
+  "description": "Short-form clips featuring Iconic London. The logo must appear clearly at least once per clip. UK and US creators only. Target women aged 25–45 interested in beauty, fashion, fitness and lifestyle. Do not post before 7 December. All clippers must be approved first.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Keep the Iconic London logo clearly visible at least once in every clip",
+      "Use the GLOW & TELL episode as source footage",
+      "Use the trailer as a style reference",
+      "Include screenshots of your account analytics with each draft submission"
+    ],
+    "dont": [
+      "Do not post before 7 December 2026",
+      "Do not publish before 7 December",
+      "Do not use unapproved footage or assets"
+    ]
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.96,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 2551,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.96,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.96,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.96,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 3928.5,
+    "remaining": 3928.5,
+    "currency": "USD",
+    "updated_at": "2026-12-01"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-01",
+  "cr_id": "3430f704-4a9e-41b7-995c-7067c7c6012d",
+  "guidelines": "Use the GLOW & TELL episode as source footage. Use the trailer as a style reference.\nKeep the Iconic London logo clearly visible at least once in every clip.\nDo not publish before 7 December 2026. Wait until 7 December to post.\nCreators must apply and receive approval before posting.\nOnly use the supplied footage and assets.\nInclude screenshots of your account analytics with each draft submission, showing audience location, age and gender.",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": true,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 2,
+  "launched_at": "2026-12-01T16:32:57.000Z",
+  "audience": "UK and US women aged 25-45 interested in beauty, fashion, fitness and lifestyle",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "c5d39515076b33a3",
+  "enriched": true
+}
