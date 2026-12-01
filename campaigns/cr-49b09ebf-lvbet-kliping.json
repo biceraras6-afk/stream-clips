@@ -50,7 +50,7 @@
   },
   "budget": {
     "total": 1057.93,
-    "remaining": 763.23,
+    "remaining": 742.32,
     "currency": "USD",
     "updated_at": "2026-12-01"
   },
@@ -80,18 +80,19 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 303,
-    "total_views": 348557,
-    "creators": 36,
-    "avg_views": 1150,
-    "avg_payout": 0.97,
-    "updated_at": "2026-12-01T05:26:13.000Z"
+    "approved": 322,
+    "total_views": 371015,
+    "creators": 37,
+    "avg_views": 1152,
+    "avg_payout": 0.98,
+    "updated_at": "2026-12-01T08:40:14.000Z"
   },
   "references": [
     "https://www.tiktok.com/@latvijasklipotjs/video/7712496254369942806",
     "https://www.tiktok.com/@lampu_specialists/video/7712141161183366422",
-    "https://www.tiktok.com/@kaskasnekas/video/7712506881222167830",
+    "https://www.tiktok.com/@griezuboksu/video/7714046517232815367",
     "https://www.tiktok.com/@latvclip/video/7713176536949558550",
+    "https://www.tiktok.com/@kaskasnekas/video/7712506881222167830",
     "https://www.tiktok.com/@lvclipping/video/7713934409119976726"
   ],
   "locked_references": null,
