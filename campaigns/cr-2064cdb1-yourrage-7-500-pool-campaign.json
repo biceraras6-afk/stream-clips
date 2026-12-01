@@ -73,7 +73,7 @@
     "total": 7500.0,
     "remaining": 7500.0,
     "currency": "USD",
-    "updated_at": "2026-11-28"
+    "updated_at": "2026-12-01"
   },
   "deadline": null,
   "submission": {
@@ -101,23 +101,23 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 311,
-    "total_views": 1699001,
-    "creators": 86,
-    "avg_views": 5463,
+    "approved": 1755,
+    "total_views": 6294346,
+    "creators": 370,
+    "avg_views": 3587,
     "avg_payout": 0.0,
-    "updated_at": "2026-11-28T04:18:19.000Z"
+    "updated_at": "2026-12-01T05:24:20.000Z"
   },
   "references": [
+    "https://www.tiktok.com/@streamermemerofficial/video/7711517078020279558",
     "https://www.tiktok.com/@viralhotbox007/video/7711299279763115277",
-    "https://www.tiktok.com/@warzone.culture/video/7711496049415720224",
+    "https://x.com/yoxics/status/2125813765094674507",
+    "https://x.com/rageupdates/status/2125812707794280555",
+    "https://www.tiktok.com/@poggerclipz/video/7711942803185519902",
     "https://www.youtube.com/watch?v=n5-1GVyMrSo",
-    "https://www.youtube.com/watch?v=zTCYxBUEo-4",
-    "https://www.tiktok.com/@rageyy__/video/7711255720901102861",
-    "https://www.youtube.com/watch?v=5uZSThIQP9A",
-    "https://www.youtube.com/watch?v=QK_9UqRFR_M",
-    "https://www.youtube.com/watch?v=UYrcB8coo6U",
-    "https://www.youtube.com/watch?v=4zhrc2yKjMo"
+    "https://www.tiktok.com/@tjrpaysmetoclip/video/7712913741616123150",
+    "https://www.youtube.com/watch?v=8s0w2hUDQt4",
+    "https://www.youtube.com/watch?v=zTCYxBUEo-4"
   ],
   "locked_references": null,
   "launched_at": "2026-11-22T23:12:14.000Z",
