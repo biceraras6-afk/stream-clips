@@ -72,7 +72,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1128.95,
+    "remaining": 1128.7,
     "currency": "USD",
     "updated_at": "2026-12-01"
   },
@@ -103,11 +103,11 @@
   "content_rules": {},
   "stats": {
     "approved": 590,
-    "total_views": 654280,
+    "total_views": 654694,
     "creators": 225,
-    "avg_views": 1109,
+    "avg_views": 1110,
     "avg_payout": 1.48,
-    "updated_at": "2026-12-01T20:26:38.000Z"
+    "updated_at": "2026-12-01T22:56:39.000Z"
   },
   "references": [
     "https://www.tiktok.com/@realsuperstarclips/video/7710314111648730388",

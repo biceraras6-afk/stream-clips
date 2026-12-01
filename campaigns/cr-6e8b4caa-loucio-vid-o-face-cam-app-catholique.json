@@ -1,0 +1,99 @@
+{
+  "id": "cr-6e8b4caa-loucio-vid-o-face-cam-app-catholique",
+  "title": "Loucio – Vidéo face cam app catholique",
+  "url": "https://contentrewards.com/c/campaigns/6e8b4caa-2c7a-43ec-a6ef-5a8e457a6b7e",
+  "status": "open",
+  "brand": "Loucio",
+  "streamer": null,
+  "category": "mobile-app",
+  "language": null,
+  "description": "Fais une vidéo face cam pour présenter Loucio, l'app compagnon pour revenir à la foi catholique ou la redécouvrir. On t'envoie les scripts et un accès gratuit à l'app.",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 2.0,
+    "max_payout_per_clip": 200.0,
+    "min_views": 2000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 200.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-01"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-01",
+  "cr_id": "6e8b4caa-2c7a-43ec-a6ef-5a8e457a6b7e",
+  "guidelines": "Vidéo en français, face cam, format vertical, 30 à 60 secondes.\nLes scripts sont dans le PDF « Scripts Loucio » (ressources de la campagne).\nChoisis le script que tu prèferes. Les musiques sont aussi dans chaque script.\nSI besoin d'un accès gratuit à l'app envoie nous un dm tiktok.\nAccroche forte dans les 2 premières secondes, accentue la premiere phrase avec de l'energie !\nObligatoire : ajoute au moins une image de l'app pendant que tu parles (banque d'images dans les ressources de la campagne).\nTu peux aussi filmer l'app sur ton téléphone, en plus de l'image obligatoire.\nLa légende met : Rapproche-toi de Dieu avec Loucio #chretien #tiktokcatholique\nAucune vue achetée : toute vidéo aux statistiques suspectes sera refusée\nLa vidéo doit rester en ligne au moins 30 jours",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": true,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": true,
+    "draftCaptionRequired": true
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 6,
+  "launched_at": "2026-12-01T20:58:55.000Z",
+  "brief_hash": "a2b8ff30dbcfb23b"
+}

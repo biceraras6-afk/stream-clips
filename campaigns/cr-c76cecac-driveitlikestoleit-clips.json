@@ -1,0 +1,112 @@
+{
+  "id": "cr-c76cecac-driveitlikestoleit-clips",
+  "title": "Driveitlikestoleit Clips",
+  "url": "https://contentrewards.com/c/campaigns/c76cecac-adfd-462f-8a13-d16b44d45a99",
+  "status": "open",
+  "brand": "Brazil Clips",
+  "streamer": null,
+  "category": "entertainment",
+  "language": null,
+  "description": "Gerar o maior número possível de cortes através dos vídeos presentes nas redes do Driveitlikestoleit , use sua criatividade, procure os formatos mais virais, e seja pago por cada clipe enviado.\nSeja criativo.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.3,
+    "min_payout": 0.3,
+    "max_payout_per_clip": 100.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.3,
+        "min_payout": 0.3,
+        "max_payout_per_clip": 100.0
+      },
+      "instagram": {
+        "rate_per_1k": 0.3,
+        "min_payout": 0.3,
+        "max_payout_per_clip": 100.0
+      },
+      "youtube": {
+        "rate_per_1k": 0.3,
+        "min_payout": 0.3,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1350.0,
+    "remaining": 989.84,
+    "currency": "USD",
+    "updated_at": "2026-12-01"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-01",
+  "cr_id": "c76cecac-adfd-462f-8a13-d16b44d45a99",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 169,
+    "total_views": 1111761,
+    "creators": 15,
+    "avg_views": 6578,
+    "avg_payout": 2.13,
+    "updated_at": "2026-12-01T22:56:41.000Z"
+  },
+  "references": [
+    "https://www.tiktok.com/@codigos_elite/video/7702562203739753780",
+    "https://www.tiktok.com/@magocortes7oficial/video/7702942432022891797",
+    "https://www.youtube.com/watch?v=N2QvzeL2O0s",
+    "https://www.youtube.com/watch?v=C3WRNkNDQRk"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-10-07T03:28:49.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "48b2ce201e21d531",
+  "enriched": true
+}
