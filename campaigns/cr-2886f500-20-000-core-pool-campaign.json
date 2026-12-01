@@ -73,7 +73,7 @@
     "total": 20000.0,
     "remaining": 20000.0,
     "currency": "USD",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-01"
   },
   "deadline": null,
   "submission": {
@@ -101,12 +101,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 6611,
-    "total_views": 107565227,
-    "creators": 922,
-    "avg_views": 16271,
+    "approved": 6691,
+    "total_views": 108797894,
+    "creators": 933,
+    "avg_views": 16260,
     "avg_payout": 0.0,
-    "updated_at": "2026-11-30T22:26:17.000Z"
+    "updated_at": "2026-12-01T02:20:17.000Z"
   },
   "references": [
     "https://www.tiktok.com/@jacobtheclipper/video/7710061821582920973",

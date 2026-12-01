@@ -62,7 +62,7 @@
     "total": 25000.0,
     "remaining": 25000.0,
     "currency": "USD",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-01"
   },
   "deadline": null,
   "submission": {
@@ -90,12 +90,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 5273,
-    "total_views": 86622844,
-    "creators": 1272,
-    "avg_views": 16428,
+    "approved": 5590,
+    "total_views": 88496252,
+    "creators": 1312,
+    "avg_views": 15831,
     "avg_payout": 0.0,
-    "updated_at": "2026-11-30T22:26:18.000Z"
+    "updated_at": "2026-12-01T02:18:18.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=4SO16InED5g",
