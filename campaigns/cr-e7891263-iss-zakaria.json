@@ -1,0 +1,97 @@
+{
+  "id": "cr-e7891263-iss-zakaria",
+  "title": "Iss - Zakaria",
+  "url": "https://contentrewards.com/c/campaigns/e7891263-d581-49db-87ee-7a870ef5d8d0",
+  "status": "open",
+  "brand": "Imagine Médias",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Campagne de clipping multi-formats autour du morceau « Zakaria » de Iss. Exploitation de références cinématographiques, créateurs de contenu, gaming, football et sports de combat pour créer des contenus viraux, maximiser la visibilité du morceau et générer 1 million de vues cumulées.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.5,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 250.0,
+    "min_views": 667,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.5,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.5,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.5,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1500.0,
+    "remaining": 1500.0,
+    "currency": "USD",
+    "updated_at": "2026-12-02"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-02",
+  "cr_id": "e7891263-d581-49db-87ee-7a870ef5d8d0",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 5,
+    "total_views": 126,
+    "creators": 5,
+    "avg_views": 25,
+    "avg_payout": 0.0,
+    "updated_at": "2026-12-02T14:36:34.000Z"
+  },
+  "references": [
+    "https://www.instagram.com/reel/DgcnpjySM77/",
+    "https://www.instagram.com/reel/Dgcm5aqtCtZ/",
+    "https://www.youtube.com/watch?v=VdnoGBvAXx4"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-02T12:26:17.000Z",
+  "brief_hash": "b9f19e01e2bedeb5"
+}
