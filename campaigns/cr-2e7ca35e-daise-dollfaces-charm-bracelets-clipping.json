@@ -50,7 +50,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 5214.38,
+    "remaining": 5144.07,
     "currency": "USD",
     "updated_at": "2026-12-02"
   },
@@ -81,11 +81,11 @@
   "content_rules": {},
   "stats": {
     "approved": 510,
-    "total_views": 2317897,
+    "total_views": 2345327,
     "creators": 48,
-    "avg_views": 4545,
-    "avg_payout": 9.38,
-    "updated_at": "2026-12-02T05:30:39.000Z"
+    "avg_views": 4599,
+    "avg_payout": 9.52,
+    "updated_at": "2026-12-02T08:56:45.000Z"
   },
   "references": [
     "https://www.tiktok.com/@unboxingtherapy08/video/7698827552785222933",

@@ -1,0 +1,114 @@
+{
+  "id": "cr-30f6ae15-bc-game-big-win-clipping-campaign",
+  "title": "BC.GAME Big Win Clipping Campaign",
+  "url": "https://contentrewards.com/c/campaigns/30f6ae15-643b-493a-a0fb-50b924ec3122",
+  "status": "open",
+  "brand": "BC.GAME",
+  "streamer": null,
+  "category": "gambling",
+  "language": null,
+  "description": "Turn BC.GAME streamers' biggest wins into engaging short-form videos! We provide exciting Big Win moments. Your job is to edit these highlights into attention-grabbing clips and publish them on TikTok, YouTube Shorts or Instagram Reels to help BC.GAME reach a wider audience.",
+  "source": {
+    "type": "clips",
+    "urls": [],
+    "permission_quote": "Turn BC.GAME streamers' biggest wins into engaging short-form videos!"
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "x"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Edit highlights into attention-grabbing clips",
+      "Publish on TikTok, YouTube Shorts, or Instagram Reels"
+    ],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 20.0,
+    "min_views": 500,
+    "per_platform": {
+      "x": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 20.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 20.0
+      },
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 20.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 2000.0,
+    "remaining": 2000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-02"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-02",
+  "cr_id": "30f6ae15-643b-493a-a0fb-50b924ec3122",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": true,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-02T06:38:35.000Z",
+  "flags": {
+    "gambling": true,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "01412956e293b5b7",
+  "enriched": true
+}
