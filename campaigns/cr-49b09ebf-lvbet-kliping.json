@@ -50,7 +50,7 @@
   },
   "budget": {
     "total": 1057.93,
-    "remaining": 582.23,
+    "remaining": 573.26,
     "currency": "USD",
     "updated_at": "2026-12-02"
   },
@@ -81,11 +81,11 @@
   "content_rules": {},
   "stats": {
     "approved": 376,
-    "total_views": 526274,
+    "total_views": 536532,
     "creators": 37,
-    "avg_views": 1400,
-    "avg_payout": 1.27,
-    "updated_at": "2026-12-02T14:36:45.000Z"
+    "avg_views": 1427,
+    "avg_payout": 1.29,
+    "updated_at": "2026-12-02T17:18:43.000Z"
   },
   "references": [
     "https://www.tiktok.com/@latvijasklipotjs/video/7712496254369942806",

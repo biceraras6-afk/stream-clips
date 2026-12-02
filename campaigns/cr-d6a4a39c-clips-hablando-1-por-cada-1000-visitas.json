@@ -1,0 +1,132 @@
+{
+  "id": "cr-d6a4a39c-clips-hablando-1-por-cada-1000-visitas",
+  "title": "Clips Hablando - 1$ por cada 1000 visitas",
+  "url": "https://contentrewards.com/c/campaigns/d6a4a39c-9c71-4d07-9f06-1539d4cd542e",
+  "status": "open",
+  "brand": "Carlos Esparraga Clipping",
+  "streamer": null,
+  "category": "personal-brand",
+  "language": null,
+  "description": "Gana dinero clipeando a Carlos Esparraga. ",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 10.0,
+    "max_payout_per_clip": 90.0,
+    "min_views": 10000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.3,
+        "min_payout": 7.5,
+        "max_payout_per_clip": 50.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 10.0,
+        "max_payout_per_clip": 90.0
+      },
+      "youtube": {
+        "rate_per_1k": 0.2,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 30.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 9749.0,
+    "remaining": 9749.0,
+    "currency": "USD",
+    "updated_at": "2026-12-02"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-02",
+  "cr_id": "d6a4a39c-9c71-4d07-9f06-1539d4cd542e",
+  "guidelines": "$51",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "caption": {
+      "mentions": [
+        "@carlos_espaarraga4"
+      ]
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "reviewerOnly": [
+      "El clip debe durar minimo 10 segundos.",
+      "Carlos debe aparecer un 70% del video.",
+      "PROHIBIDO CONECTAR INSTAGRAM CON FACEBOOK.",
+      "La PRIMERA linea de la descripcion en INSTAGRAM debe ser:",
+      "\"Cuenta principal: @carlos_espaarraga4\" y etiquetarlo en la publicacion.",
+      "La PRIMERA linea de la descripcion en Youtube y Tiktok debe ser:",
+      "\"Sigueme en Instagram: @carlos_espaarraga4 \"",
+      "Queda prohibido utilizar ganchos de mujeres, humoristicos o nada que no tenga que ver con carlos.",
+      "Para poder monetizar un video o un reto, tienes que estar activo en las 3 redes sociales subiendo 1 reel al dia.",
+      "No se puede monetizar el mismo video mas de una vez, a menos que se haya cambiado notablemente la edicion.",
+      "Hay que hacer todo lo posible por tener la maxima audiencia española, esos clips tendran prioridad a la hora de ser aceptados.",
+      "Cualquier video que no encaje con la vision y valores de carlos sera rechazado y el creador sera expulsado.",
+      "No se pueden resubir videos de otros creadores. Puedes utilizar la misma idea y replicarlo parecido, pero con tu propio estilo.",
+      "El video no puede tener marcas de agua."
+    ],
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-02T17:18:42.000Z"
+  },
+  "references": [],
+  "locked_references": 1,
+  "launched_at": "2026-12-02T16:29:31.000Z",
+  "brief_hash": "cf604cc3fbb2f8d5"
+}
