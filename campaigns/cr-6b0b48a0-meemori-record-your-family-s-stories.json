@@ -1,0 +1,117 @@
+{
+  "id": "cr-6b0b48a0-meemori-record-your-family-s-stories",
+  "title": "Meemori: record your family's stories",
+  "url": "https://contentrewards.com/c/campaigns/6b0b48a0-7a41-4b37-961e-b96cffe5937f",
+  "status": "open",
+  "brand": "Gvahim s.r.o.",
+  "streamer": null,
+  "category": "lifestyle",
+  "language": null,
+  "description": "Meemori is a free app for recording a conversation with someone close to you: a parent, a grandparent, a friend. It writes the questions and keeps every word in their own voice. Film a real conversation with someone you love this Christmas, with the app on screen. 15 to 45 seconds, vertical.",
+  "source": null,
+  "platforms": [
+    "facebook",
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 2500,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "facebook": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-02"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-02",
+  "cr_id": "6b0b48a0-7a41-4b37-961e-b96cffe5937f",
+  "guidelines": "$51",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 10,
+  "launched_at": "2026-12-02T17:22:32.000Z",
+  "brief_hash": "53ffeb5529e1195e"
+}
