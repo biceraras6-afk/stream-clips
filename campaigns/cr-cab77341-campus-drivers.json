@@ -1,0 +1,93 @@
+{
+  "id": "cr-cab77341-campus-drivers",
+  "title": "Campus Drivers",
+  "url": "https://contentrewards.com/c/campaigns/cab77341-1f93-412a-926c-e65185ca900d",
+  "status": "open",
+  "brand": "Clouted",
+  "streamer": null,
+  "category": "movie-tv-show",
+  "language": null,
+  "description": "Lois enters Belrose University alongside Max, the one she loves, but heartbreak leads her to cross paths with Lane—the creator of the campus's most popular app; forced into an unexpected living arrangement, their worlds collide.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 250.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-02"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-02",
+  "cr_id": "cab77341-1f93-412a-926c-e65185ca900d",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-02T05:30:39.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-02T04:35:56.000Z",
+  "brief_hash": "040499370dd7dc4f"
+}
