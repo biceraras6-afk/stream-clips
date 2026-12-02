@@ -1,0 +1,87 @@
+{
+  "id": "cr-6eb46899-vans-warped-tour-27-presale-live-all-4-c",
+  "title": "Vans Warped Tour '27 - Presale Live (All 4 Cities)",
+  "url": "https://contentrewards.com/c/campaigns/6eb46899-89b7-414f-9b8a-acde84b0656c",
+  "status": "open",
+  "brand": "Artist Influence",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Get paid per view to push the Vans Warped Tour 2027 presale on TikTok + IG. Repost edits from the repo with funny TOS: Washington DC, Long Beach, Mexico City & Orlando. Presale live now for all four. Multiple posts allowed. Read brief below. Max Payout $200+",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 150.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1500.0,
+    "remaining": 1500.0,
+    "currency": "USD",
+    "updated_at": "2026-12-02"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-02",
+  "cr_id": "6eb46899-89b7-414f-9b8a-acde84b0656c",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-02T11:34:36.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-02T08:16:22.000Z",
+  "brief_hash": "2ab43c0697d28585"
+}
