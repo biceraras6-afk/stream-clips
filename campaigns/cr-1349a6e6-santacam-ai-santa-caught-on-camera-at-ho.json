@@ -1,0 +1,118 @@
+{
+  "id": "cr-1349a6e6-santacam-ai-santa-caught-on-camera-at-ho",
+  "title": "SantaCam.ai: Santa caught on camera at home",
+  "url": "https://contentrewards.com/c/campaigns/1349a6e6-61ae-4cc6-aae3-e4f442a8d782",
+  "status": "open",
+  "brand": "SantaCam.ai",
+  "streamer": null,
+  "category": "entertainment",
+  "language": null,
+  "description": "Parents upload photos of their home and get security-camera footage of Santa visiting it on Christmas night: landing, checking the door, reading the wish list, leaving a present, falling asleep, leaving. Make reaction-style videos or cut our clips. Say \"santacam.ai\" in every post.",
+  "source": {
+    "type": "clips",
+    "urls": [],
+    "permission_quote": "Make reaction-style videos or cut our clips."
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 2500,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "1349a6e6-61ae-4cc6-aae3-e4f442a8d782",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 6,
+    "total_views": 1092,
+    "creators": 6,
+    "avg_views": 182,
+    "avg_payout": 0.0,
+    "updated_at": "2026-12-03T17:22:40.000Z"
+  },
+  "references": [
+    "https://www.instagram.com/reel/DgfbOUPpomc/",
+    "https://www.tiktok.com/@justmugi0/video/7715116647383715093",
+    "https://www.tiktok.com/@cng.3000/video/7715097649547955476",
+    "https://www.tiktok.com/@toetotoetotoe/video/7715100417977355538",
+    "https://www.tiktok.com/@aemizclps/video/7715093619803163925",
+    "https://www.youtube.com/watch?v=lOV0oRDBckM"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-03T14:25:39.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "ec05324d3babf40d",
+  "enriched": true
+}

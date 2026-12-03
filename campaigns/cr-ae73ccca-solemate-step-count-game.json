@@ -1,0 +1,87 @@
+{
+  "id": "cr-ae73ccca-solemate-step-count-game",
+  "title": "Solemate | Step Count Game",
+  "url": "https://contentrewards.com/c/campaigns/ae73ccca-e511-4ba7-99cb-c0ed2bc9adc6",
+  "status": "open",
+  "brand": "Solemate",
+  "streamer": null,
+  "category": "lifestyle",
+  "language": null,
+  "description": "Solemate turns your steps into a game where you care for a tamagotchi-style buddy and race your friends. Make UGC about caring for your Solemate or competing with friends. Put your spin on a proven reference or try a wildcard idea. Enter SOLEMATES2026 on the paywall to take your own recordings.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 500.0,
+    "min_views": 5000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 500.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 500.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "ae73ccca-e511-4ba7-99cb-c0ed2bc9adc6",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": true,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-03T17:00:35.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-03T15:32:05.000Z",
+  "brief_hash": "602b16f7864a6045"
+}

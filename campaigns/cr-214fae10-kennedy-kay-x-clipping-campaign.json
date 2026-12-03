@@ -1,0 +1,113 @@
+{
+  "id": "cr-214fae10-kennedy-kay-x-clipping-campaign",
+  "title": "Kennedy Kay X Clipping Campaign",
+  "url": "https://contentrewards.com/c/campaigns/214fae10-9ae5-4ae1-9f4e-b3ccfa8d69b0",
+  "status": "open",
+  "brand": "Kennedy Kay's Clipper Program",
+  "streamer": "Kennedy Kay",
+  "category": "personal-brand",
+  "language": null,
+  "description": "Clip Kennedy Kay, a creator with 100K+ YouTube subscribers and a large cross-platform following. Turn supplied footage into original X posts. Earn $0.35 per 1,000 verified views after 5,000 views, up to $300 per post. Quality and analytics requirements apply.",
+  "source": null,
+  "platforms": [
+    "x"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": null,
+    "min_payout": null,
+    "max_payout_per_clip": null,
+    "min_views": null,
+    "per_platform": {
+      "x": {
+        "rate_per_1k": 0.35,
+        "min_payout": 1.75,
+        "max_payout_per_clip": 300.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "214fae10-9ae5-4ae1-9f4e-b3ccfa8d69b0",
+  "guidelines": "$51",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 1,
+  "launched_at": "2026-12-03T16:57:50.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "bad54337a5ce42ba",
+  "enriched": true
+}
