@@ -1,0 +1,102 @@
+{
+  "id": "cr-d52e6d62-founding-mena-podcast",
+  "title": "FOUNDING MENA | Podcast ",
+  "url": "https://contentrewards.com/c/campaigns/d52e6d62-2341-4a7f-b7ff-761223ea89ea",
+  "status": "open",
+  "brand": "ClipHaus",
+  "streamer": null,
+  "category": "business-podcast",
+  "language": "en",
+  "description": "🎙️ Founding MENA is a business and tech podcast** featuring conversations with founders, entrepreneurs, and investors about startups, AI, business growth, and opportunities across the Middle East and North Africa.\n\n🌍 Target Audience: US and European audiences interested in entrepreneurship, ",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 150.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 5000.0,
+    "remaining": 5000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "d52e6d62-2341-4a7f-b7ff-761223ea89ea",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-03T01:02:35.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-02T23:39:42.000Z",
+  "audience": "US and European audiences",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "ad7175ec9b586a09",
+  "enriched": true
+}
