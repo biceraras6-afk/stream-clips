@@ -1,0 +1,144 @@
+{
+  "id": "cr-d4377cd4-sozopop-north-america-clipping",
+  "title": "[SOZOPOP] – North America Clipping",
+  "url": "https://contentrewards.com/c/campaigns/d4377cd4-a89b-4b0f-b76c-e6a45f832543",
+  "status": "open",
+  "brand": "SOZOPOP",
+  "streamer": null,
+  "category": "ai-tools",
+  "language": "en",
+  "description": "Make short clips showing SOZOPOP — the platform where AI turns one sentence into a playable game. Post on TikTok, YouTube Shorts or Instagram Reels. At least 60% of each video's views must come from the US and Canada. Application required. Max US$150 per video.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": 15,
+    "max_seconds": 60,
+    "aspect": "9:16"
+  },
+  "required_tags": [
+    "@SOZOPOP-Official"
+  ],
+  "hashtags": [
+    "#SOZOPOP",
+    "#AIgames"
+  ],
+  "links": [
+    "sozopop.com"
+  ],
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Hook in the first 2 seconds",
+      "Show the SOZOPOP name or logo or say \"SOZOPOP\"",
+      "Include \"sozopop.com\" in the caption",
+      "Add #SOZOPOP and #AIgames",
+      "Tag @SOZOPOP-Official on YouTube Shorts",
+      "Use vertical 9:16 format",
+      "Keep video 15–60 seconds",
+      "Include English captions or voiceover",
+      "Keep the video public for at least 30 days",
+      "Edit material into your own clip",
+      "Keep it positive and accurate"
+    ]
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 2.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 150.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.5,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 150.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "d4377cd4-a89b-4b0f-b76c-e6a45f832543",
+  "guidelines": "Hook in the first 2 seconds: show a one-sentence prompt turning into a playable game.\nShow the SOZOPOP name or logo, or say \"SOZOPOP\" in the video.\nPut \"sozopop.com\" in your caption and add #SOZOPOP #AIgames. On YouTube Shorts, also tag @SOZOPOP-Official.\nVertical 9:16 video, 15–60 seconds, with English captions or voiceover.\nEdit the material into your own clip. Do not repost the promo video unedited.\nKeep it positive and accurate. No fake claims about features or rewards.\nNo competitor products, no copyrighted music outside the platform's library.\nPosts must stay public for at least 30 days. Bought or botted views will be rejected.",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 9,
+  "launched_at": "2026-12-03T06:20:44.000Z",
+  "audience": "60%+ US and Canada",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "2b8fbf9fdbf94eb5",
+  "enriched": true
+}

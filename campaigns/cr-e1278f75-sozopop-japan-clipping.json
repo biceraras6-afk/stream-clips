@@ -1,0 +1,150 @@
+{
+  "id": "cr-e1278f75-sozopop-japan-clipping",
+  "title": "[SOZOPOP] – Japan Clipping",
+  "url": "https://contentrewards.com/c/campaigns/e1278f75-835c-4f1a-8b24-17105322bf93",
+  "status": "open",
+  "brand": "SOZOPOP",
+  "streamer": null,
+  "category": "ai-tools",
+  "language": "ja",
+  "description": "SOZOPOP（ひと言でAIがゲームを作るプラットフォーム）の切り抜き動画を作って、TikTok・YouTubeショート・Instagramリールに投稿しよう。各動画の再生数の60%以上が日本からである必要があります。応募制（審査あり）。1本あたりの報酬上限はUS$150です。",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": 15,
+    "max_seconds": 60,
+    "aspect": "9:16"
+  },
+  "required_tags": [
+    "@SOZOPOP-Official-JP"
+  ],
+  "hashtags": [
+    "#SOZOPOP",
+    "#AIゲーム"
+  ],
+  "links": [
+    "https://sozopop.com"
+  ],
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Show the moment \"ひと言のプロンプトが遊べるゲームになる\" within the first 2 seconds",
+      "Display the SOZOPOP name or logo, or say \"SOZOPOP\"",
+      "Include Japanese subtitles or narration",
+      "Use vertical 9:16 format",
+      "Keep video length between 15 and 60 seconds",
+      "Add the required hashtags and link",
+      "Tag the required handle in the caption",
+      "Edit the footage yourself",
+      "Keep the video public for at least 30 days",
+      "Maintain positive and accurate content"
+    ],
+    "dont": [
+      "Repost the original promotional video without editing",
+      "Exaggerate or make false claims about features or rewards",
+      "Include competitor products",
+      "Use copyrighted music not from the platform library",
+      "Use purchased or artificially inflated view counts"
+    ]
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 5.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 5.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      },
+      "instagram": {
+        "rate_per_1k": 3.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      },
+      "youtube": {
+        "rate_per_1k": 5.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "e1278f75-835c-4f1a-8b24-17105322bf93",
+  "guidelines": "冒頭2秒以内に「ひと言のプロンプトが遊べるゲームになる」瞬間を見せてください。\n動画内でSOZOPOPの名前またはロゴを映すか、「SOZOPOP」と言ってください。\n投稿文に「sozopop.com」と #SOZOPOP #AIゲーム を入れてください。YouTubeショートでは @SOZOPOP-Official-JP もタグ付けしてください。\n縦型9:16、15〜60秒、日本語の字幕またはナレーション付きでお願いします。\n素材は必ずご自身で編集してください。プロモーション動画をそのまま転載するのは禁止です。\nポジティブかつ正確な内容にしてください。機能や報酬についての誇張・虚偽の表現は禁止です。\n競合製品の登場、およびプラットフォームのライブラリ以外の著作権付き音楽の使用は禁止です。\n投稿は最低30日間公開してください。購入・水増しされた再生数は却下されます。",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 9,
+  "launched_at": "2026-12-03T06:21:38.000Z",
+  "audience": "60%+ JP",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "36daf3b2f4350972",
+  "enriched": true
+}
