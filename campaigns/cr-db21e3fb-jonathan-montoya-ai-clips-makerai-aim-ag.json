@@ -1,0 +1,117 @@
+{
+  "id": "cr-db21e3fb-jonathan-montoya-ai-clips-makerai-aim-ag",
+  "title": "Jonathan Montoya AI Clips: MakerAI + AIM Agent",
+  "url": "https://contentrewards.com/c/campaigns/db21e3fb-bf80-472f-8eb5-281c564f48a1",
+  "status": "open",
+  "brand": "MakerAI",
+  "streamer": null,
+  "category": "ai-tools",
+  "language": null,
+  "description": "Clip Jonathan Montoya's AI videos for two products: MakerAI builds software with AI, no coding needed, and AIM Agent is an AI chief of staff that runs a team of AI agents. Repost our clips or cut your own. $2 per 1,000 views, up to $100 per clip. Mostly US, UK, Canada and Australia viewers.",
+  "source": null,
+  "platforms": [
+    "facebook",
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 500,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 100.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 100.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 100.0
+      },
+      "facebook": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "db21e3fb-bf80-472f-8eb5-281c564f48a1",
+  "guidelines": "$51",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 5,
+  "launched_at": "2026-12-03T13:50:13.000Z",
+  "brief_hash": "b1d89d06d9a26078"
+}

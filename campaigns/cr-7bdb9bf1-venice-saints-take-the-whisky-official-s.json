@@ -1,17 +1,17 @@
 {
   "id": "cr-7bdb9bf1-venice-saints-take-the-whisky-official-s",
-  "title": "Venice Saints - Take the Whisky Official Sound",
+  "title": "Venice Saints - Take the Whiskey Official Sound",
   "url": "https://contentrewards.com/c/campaigns/7bdb9bf1-9f74-4a55-a055-6bece03eadf5",
   "status": "open",
   "brand": "Clipping Culture",
   "streamer": "Venice Saints",
   "category": "entertainment",
-  "language": null,
-  "description": "Clip the official Take the Whisky music video by Venice Saints.\nAttach the official sound to every post.\nPost on TikTok, Instagram Reels, or YouTube Shorts.\n",
+  "language": "en",
+  "description": "Clip the official Take the Whiskey music video by Venice Saints.\nAttach the official sound to every post.\nPost on TikTok, Instagram Reels, or YouTube Shorts.\n",
   "source": {
     "type": "vod",
     "urls": [],
-    "permission_quote": "Clip the official Take the Whisky music video by Venice Saints."
+    "permission_quote": "Clip the official Take the Whiskey music video by Venice Saints."
   },
   "platforms": [
     "instagram",
@@ -28,10 +28,7 @@
   "links": null,
   "disclosure": null,
   "rules": {
-    "do": [
-      "Attach the official sound to every post",
-      "Post on TikTok, Instagram Reels, or YouTube Shorts"
-    ],
+    "do": [],
     "dont": []
   },
   "overlays_allowed": null,
@@ -63,9 +60,9 @@
   },
   "budget": {
     "total": 10500.0,
-    "remaining": 10500.0,
+    "remaining": 9348.93,
     "currency": "USD",
-    "updated_at": "2026-11-28"
+    "updated_at": "2026-12-03"
   },
   "deadline": null,
   "submission": {
@@ -93,14 +90,18 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 0,
-    "total_views": 0,
-    "creators": 0,
-    "avg_views": null,
-    "avg_payout": null,
-    "updated_at": "2026-11-28T01:40:17.000Z"
+    "approved": 488,
+    "total_views": 716440,
+    "creators": 84,
+    "avg_views": 1468,
+    "avg_payout": 2.36,
+    "updated_at": "2026-12-03T14:42:43.000Z"
   },
-  "references": [],
+  "references": [
+    "https://www.instagram.com/reel/DgYMz89tsga/",
+    "https://www.tiktok.com/@unsaid_lyricss/video/7714254781262384402",
+    "https://www.tiktok.com/@redctd_141/video/7714211525191273746"
+  ],
   "locked_references": null,
   "launched_at": "2026-11-27T22:17:03.000Z",
   "flags": {
@@ -109,6 +110,6 @@
     "adult": false,
     "political": false
   },
-  "brief_hash": "dca0dfe57892140f",
+  "brief_hash": "cb9095a52ff2de26",
   "enriched": true
 }
