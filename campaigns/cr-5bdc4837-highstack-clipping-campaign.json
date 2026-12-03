@@ -1,0 +1,121 @@
+{
+  "id": "cr-5bdc4837-highstack-clipping-campaign",
+  "title": "Highstack Clipping Campaign",
+  "url": "https://contentrewards.com/c/campaigns/5bdc4837-a209-4f74-9ed0-ae10f2fbce19",
+  "status": "open",
+  "brand": "Highstack",
+  "streamer": null,
+  "category": "gambling",
+  "language": null,
+  "description": "Clip stream VODs from the 6 different Highstack KICK Streamers\n\nCreate viral, high-energy short-form clips promoting Highstack.\n\nFeature exciting gameplay, big wins, streamer reactions, entertaining moments and memorable highlights.",
+  "source": null,
+  "platforms": [
+    "facebook",
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 200.0,
+    "min_views": 500,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 200.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 200.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 200.0
+      },
+      "x": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 200.0
+      },
+      "facebook": {
+        "rate_per_1k": 2.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 200.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 996.48,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "5bdc4837-a209-4f74-9ed0-ae10f2fbce19",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 2,
+    "total_views": 1605,
+    "creators": 2,
+    "avg_views": 802,
+    "avg_payout": 1.76,
+    "updated_at": "2026-12-03T20:08:41.000Z"
+  },
+  "references": [
+    "https://www.instagram.com/reel/Dgf4ZJZRYto/"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-03T18:46:21.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "d5666c648a6116a5",
+  "enriched": true
+}

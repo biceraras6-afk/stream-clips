@@ -1,0 +1,89 @@
+{
+  "id": "cr-5617288d-the-hunting-wives-goldie-boutilier",
+  "title": "The Hunting Wives - Goldie Boutilier",
+  "url": "https://contentrewards.com/c/campaigns/5617288d-8b18-4419-ad86-7d55777b267b",
+  "status": "open",
+  "brand": "Verge Records",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Season 2 of everyone's favorite sapphic small-town mystery drama is back in a big way and everyone online is posting videos of the steamy and raunchy scenes. The show is trending everywhere, and its theme song is a big part of that. Pair a clip from the show with its theme song and cash in.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.5,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 10000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.5,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 150.0
+      },
+      "instagram": {
+        "rate_per_1k": 0.25,
+        "min_payout": 10.0,
+        "max_payout_per_clip": 75.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-03"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-03",
+  "cr_id": "5617288d-8b18-4419-ad86-7d55777b267b",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 1,
+    "total_views": 273,
+    "creators": 1,
+    "avg_views": 273,
+    "avg_payout": 0.0,
+    "updated_at": "2026-12-03T19:56:38.000Z"
+  },
+  "references": [
+    "https://www.tiktok.com/@zeitgeistshampoo/video/7715143954441768205"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-03T17:16:35.000Z",
+  "brief_hash": "4a0f8aae9d2bf677"
+}
