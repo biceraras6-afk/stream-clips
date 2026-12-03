@@ -10,6 +10,7 @@
   "description": "Promote Marathon's Symbiosis update launching December 8, highlighting new gameplay features, improvements, and the opportunity to experience the full game for free.\n\nThe goal is to show players what has changed, why Marathon is worth trying, and encourage new and returning players to jump in.\n",
   "source": null,
   "platforms": [
+    "instagram",
     "tiktok",
     "youtube"
   ],
@@ -44,13 +45,18 @@
         "rate_per_1k": 1.5,
         "min_payout": 1.5,
         "max_payout_per_clip": 250.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.5,
+        "min_payout": 1.5,
+        "max_payout_per_clip": 250.0
       }
     },
     "geo_priced": false
   },
   "budget": {
     "total": 1000.0,
-    "remaining": 967.91,
+    "remaining": 684.68,
     "currency": "USD",
     "updated_at": "2026-12-03"
   },
@@ -80,22 +86,22 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 92,
-    "total_views": 66434,
-    "creators": 54,
-    "avg_views": 722,
-    "avg_payout": 0.35,
-    "updated_at": "2026-12-03T09:02:44.000Z"
+    "approved": 95,
+    "total_views": 322673,
+    "creators": 55,
+    "avg_views": 3397,
+    "avg_payout": 3.32,
+    "updated_at": "2026-12-03T11:42:41.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=D--UegwlbKQ",
+    "https://www.youtube.com/watch?v=Vo9sYukadEs",
     "https://www.youtube.com/watch?v=QTORFIwNJx8",
-    "https://www.youtube.com/watch?v=Ju7BdnbT77M",
+    "https://www.youtube.com/watch?v=yhbtS5wGe8Q",
     "https://www.youtube.com/watch?v=XH2ITRc8Zbc",
-    "https://www.youtube.com/watch?v=2_adFzcTy0Y",
     "https://www.youtube.com/watch?v=DAPdWjYT30Q",
-    "https://www.youtube.com/watch?v=FgNYBQY2Yfs",
-    "https://www.youtube.com/watch?v=b7-kwfFanHg"
+    "https://www.youtube.com/watch?v=2_adFzcTy0Y",
+    "https://www.youtube.com/watch?v=MREOXYG1NIA"
   ],
   "locked_references": null,
   "launched_at": "2026-12-02T01:02:13.000Z",
