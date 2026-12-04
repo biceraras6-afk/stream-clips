@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 1000.0,
-    "remaining": 559.71,
+    "remaining": 550.77,
     "currency": "USD",
     "updated_at": "2026-12-04"
   },
@@ -87,11 +87,11 @@
   "content_rules": {},
   "stats": {
     "approved": 183,
-    "total_views": 428121,
+    "total_views": 431124,
     "creators": 90,
-    "avg_views": 2339,
-    "avg_payout": 2.41,
-    "updated_at": "2026-12-04T07:48:44.000Z"
+    "avg_views": 2356,
+    "avg_payout": 2.45,
+    "updated_at": "2026-12-04T10:24:45.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=D--UegwlbKQ",
@@ -99,7 +99,6 @@
     "https://www.youtube.com/watch?v=ZR8EEPE0NkE",
     "https://www.youtube.com/watch?v=yhbtS5wGe8Q",
     "https://www.youtube.com/watch?v=67SiDoZVEeE",
-    "https://www.tiktok.com/@beanlegen/video/7715044652348427528",
     "https://www.youtube.com/watch?v=Vo9sYukadEs"
   ],
   "locked_references": null,
