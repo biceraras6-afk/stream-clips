@@ -1,0 +1,87 @@
+{
+  "id": "cr-2081abab-sammer-no-te-alcanzan-gta-vi",
+  "title": "Sammer - No Te Alcanzan (GTA VI)",
+  "url": "https://contentrewards.com/c/campaigns/2081abab-d266-400f-bb3d-a1a39c50fd05",
+  "status": "open",
+  "brand": "Verge Records",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "This is a Spanish-language clipping campaign that pairs pensive, nostalgic animated scenes and GTA 6 moments with Sammer's new single. The song is romantic and nostalgic. It's about giving everything to someone and feeling like it's never enough: the \"te amos\" don't reach them.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.5,
+    "min_payout": 10.0,
+    "max_payout_per_clip": 200.0,
+    "min_views": 20000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.5,
+        "min_payout": 10.0,
+        "max_payout_per_clip": 200.0
+      },
+      "instagram": {
+        "rate_per_1k": 0.25,
+        "min_payout": 15.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-04"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-04",
+  "cr_id": "2081abab-d266-400f-bb3d-a1a39c50fd05",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-04T20:46:37.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-04T19:47:07.000Z",
+  "brief_hash": "a0285513dd01212b"
+}

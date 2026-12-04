@@ -56,9 +56,9 @@
   },
   "budget": {
     "total": 10500.0,
-    "remaining": 10500.0,
+    "remaining": 10321.37,
     "currency": "USD",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   },
   "deadline": null,
   "submission": {
@@ -86,14 +86,24 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 0,
-    "total_views": 0,
-    "creators": 0,
-    "avg_views": null,
-    "avg_payout": null,
-    "updated_at": "2026-12-03T19:18:43.000Z"
+    "approved": 51,
+    "total_views": 3466973,
+    "creators": 39,
+    "avg_views": 67980,
+    "avg_payout": 3.5,
+    "updated_at": "2026-12-04T22:14:43.000Z"
   },
-  "references": [],
+  "references": [
+    "https://www.tiktok.com/@clipsbyburduli/video/7715280720243051828",
+    "https://www.tiktok.com/@yoooclips11/video/7715226451984846087",
+    "https://www.tiktok.com/@agnesaaa_x/video/7715162693723835670",
+    "https://www.tiktok.com/@silly__clips/video/7715206852199353622",
+    "https://www.instagram.com/reel/DggRgbpNgAe/",
+    "https://www.youtube.com/watch?v=DANTvdVdSgI",
+    "https://www.tiktok.com/@wixxey__/video/7715482481406774558",
+    "https://www.instagram.com/reel/DggjK_Pxbuq/",
+    "https://www.tiktok.com/@scroll_back/video/7715191267256306977"
+  ],
   "locked_references": null,
   "launched_at": "2026-12-03T18:57:19.000Z",
   "flags": {

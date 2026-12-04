@@ -1,0 +1,87 @@
+{
+  "id": "cr-0d9da6ce-hintora-clipping-1-per-1k-views",
+  "title": "Hintora Clipping | $1 per 1K views",
+  "url": "https://contentrewards.com/c/campaigns/0d9da6ce-6bc1-4a1f-8273-f13d9974aaff",
+  "status": "open",
+  "brand": "Spektra",
+  "streamer": null,
+  "category": "ai-tools",
+  "language": null,
+  "description": "Clip our Hintora footage into short videos and get paid $1 per 1,000 views on Instagram and TikTok, up to $250 per clip. Hintora is Visual AI for Mac and Windows: ask out loud about anything on your screen and it points at the exact button to click. All footage provided. 40% Tier 1 audience needed.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 250.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 10000.0,
+    "remaining": 10000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-04"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-04",
+  "cr_id": "0d9da6ce-6bc1-4a1f-8273-f13d9974aaff",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-04T20:10:36.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-04T19:06:16.000Z",
+  "brief_hash": "072bd19810d1c5ca"
+}

@@ -31,23 +31,23 @@
   "payment": {
     "model": "cpm",
     "amount_per_post": null,
-    "rate_per_1k": 2.0,
+    "rate_per_1k": 1.5,
     "min_payout": 5.0,
     "max_payout_per_clip": 400.0,
-    "min_views": 2500,
+    "min_views": 3333,
     "per_platform": {
       "tiktok": {
-        "rate_per_1k": 2.0,
+        "rate_per_1k": 1.5,
         "min_payout": 5.0,
         "max_payout_per_clip": 400.0
       },
       "instagram": {
-        "rate_per_1k": 2.0,
+        "rate_per_1k": 1.5,
         "min_payout": 5.0,
         "max_payout_per_clip": 400.0
       },
       "youtube": {
-        "rate_per_1k": 2.0,
+        "rate_per_1k": 1.5,
         "min_payout": 5.0,
         "max_payout_per_clip": 400.0
       }
@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 9489.98,
+    "remaining": 9417.36,
     "currency": "USD",
     "updated_at": "2026-12-04"
   },
@@ -86,15 +86,14 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 228,
-    "total_views": 290584,
-    "creators": 99,
-    "avg_views": 1274,
-    "avg_payout": 2.24,
-    "updated_at": "2026-12-04T19:36:47.000Z"
+    "approved": 984,
+    "total_views": 392289,
+    "creators": 312,
+    "avg_views": 399,
+    "avg_payout": 0.59,
+    "updated_at": "2026-12-04T22:12:41.000Z"
   },
   "references": [
-    "https://www.instagram.com/reel/DgcY3gXypkr/",
     "https://www.tiktok.com/@getttheroblox/video/7714987100474543367",
     "https://www.instagram.com/reel/DgdkQfEKDhp/",
     "https://www.instagram.com/reel/DgeWUZVJRyO/",
