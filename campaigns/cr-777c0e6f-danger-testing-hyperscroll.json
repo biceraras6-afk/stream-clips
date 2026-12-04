@@ -1,0 +1,93 @@
+{
+  "id": "cr-777c0e6f-danger-testing-hyperscroll",
+  "title": "DANGER TESTING | HyperScroll",
+  "url": "https://contentrewards.com/c/campaigns/777c0e6f-8d0c-4469-a03d-990ee7520388",
+  "status": "open",
+  "brand": "ClipHaus",
+  "streamer": null,
+  "category": "app",
+  "language": null,
+  "description": "Meet **HyperScroll**, the internet's most ridiculous scrolling experience. 💀\n\nWhy scroll one feed when you can scroll **FOUR at the same time?**\n\nWe're looking for creators to make funny, engaging content that gets people talking about HyperScroll.\n\nThink memes, POVs, reactions, screen recordings, ",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.75,
+    "min_payout": 0.75,
+    "max_payout_per_clip": 125.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.75,
+        "min_payout": 0.75,
+        "max_payout_per_clip": 125.0
+      },
+      "instagram": {
+        "rate_per_1k": 0.75,
+        "min_payout": 0.75,
+        "max_payout_per_clip": 125.0
+      },
+      "youtube": {
+        "rate_per_1k": 0.75,
+        "min_payout": 0.75,
+        "max_payout_per_clip": 125.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 3000.0,
+    "remaining": 3000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-04"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-04",
+  "cr_id": "777c0e6f-8d0c-4469-a03d-990ee7520388",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-04T06:07:29.000Z",
+  "brief_hash": "437ece38f3958719"
+}
