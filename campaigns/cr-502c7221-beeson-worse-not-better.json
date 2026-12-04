@@ -1,0 +1,81 @@
+{
+  "id": "cr-502c7221-beeson-worse-not-better",
+  "title": "Beeson - Worse Not Better",
+  "url": "https://contentrewards.com/c/campaigns/502c7221-1ed6-4460-8f4d-b9ca2a081cb1",
+  "status": "open",
+  "brand": "Digital E-Clipz",
+  "streamer": null,
+  "category": "sound-campaign",
+  "language": null,
+  "description": "Post clips from nostalgic TV shows and movies (Gilmore Girls, Gossip Girl, 2000s rom-coms, etc.), cozy holiday edits, and relatable coming-of-age content using Beeson's new song “Worse Not Better.” All content should lean towards a female audience.",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 250.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-04"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-04",
+  "cr_id": "502c7221-1ed6-4460-8f4d-b9ca2a081cb1",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-04T15:06:42.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-04T14:53:00.000Z",
+  "brief_hash": "59664a2b84a95492"
+}
