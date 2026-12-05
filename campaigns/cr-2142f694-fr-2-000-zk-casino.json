@@ -1,0 +1,93 @@
+{
+  "id": "cr-2142f694-fr-2-000-zk-casino",
+  "title": "FR $2,000 ZK CASINO",
+  "url": "https://contentrewards.com/c/campaigns/2142f694-9c76-48e9-bbc2-ec7e28ce1b7a",
+  "status": "open",
+  "brand": "Burst Clipping",
+  "streamer": null,
+  "category": "casino",
+  "language": null,
+  "description": "Clippe le contenu casino de ZK et gagne 2.00$ pour chaque 1000 vues.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "x",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 2500,
+    "per_platform": {
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      },
+      "x": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 2000.0,
+    "remaining": 2000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-05"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-05",
+  "cr_id": "2142f694-9c76-48e9-bbc2-ec7e28ce1b7a",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-05T21:26:35.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-05T20:12:11.000Z",
+  "brief_hash": "baaa1a3eae8271f3"
+}

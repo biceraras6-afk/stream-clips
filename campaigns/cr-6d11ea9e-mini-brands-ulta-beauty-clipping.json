@@ -50,7 +50,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 5357.61,
+    "remaining": 5355.01,
     "currency": "USD",
     "updated_at": "2026-12-05"
   },
@@ -81,11 +81,11 @@
   "content_rules": {},
   "stats": {
     "approved": 426,
-    "total_views": 1804676,
+    "total_views": 1806196,
     "creators": 61,
-    "avg_views": 4236,
+    "avg_views": 4240,
     "avg_payout": 10.9,
-    "updated_at": "2026-12-05T19:20:37.000Z"
+    "updated_at": "2026-12-05T22:00:37.000Z"
   },
   "references": [
     "https://www.tiktok.com/@realmltap56/video/7699227849856797965",
