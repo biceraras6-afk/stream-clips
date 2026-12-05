@@ -1,0 +1,99 @@
+{
+  "id": "cr-e5d61c7a-fr-3-000-zk-lifestyle",
+  "title": "FR $3,000 ZK LIFESTYLE",
+  "url": "https://contentrewards.com/c/campaigns/e5d61c7a-cac2-4b6f-8788-bba763181301",
+  "status": "open",
+  "brand": "Burst Clipping",
+  "streamer": null,
+  "category": "lifestyle",
+  "language": null,
+  "description": "Clippe le contenu lifestyle de ZK et gagne 1.5$ pour chaque 1000 vues.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 7.5,
+    "max_payout_per_clip": 75.0,
+    "min_views": 7500,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 7.5,
+        "max_payout_per_clip": 75.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 7.5,
+        "max_payout_per_clip": 75.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.0,
+        "min_payout": 7.5,
+        "max_payout_per_clip": 75.0
+      },
+      "x": {
+        "rate_per_1k": 1.0,
+        "min_payout": 7.5,
+        "max_payout_per_clip": 75.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 3000.0,
+    "remaining": 3000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-05"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-05",
+  "cr_id": "e5d61c7a-cac2-4b6f-8788-bba763181301",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-05T18:50:05.000Z",
+  "brief_hash": "33e07b47e61e00ce"
+}
