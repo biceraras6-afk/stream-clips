@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 10500.0,
-    "remaining": 9683.63,
+    "remaining": 9646.42,
     "currency": "USD",
     "updated_at": "2026-12-05"
   },
@@ -86,12 +86,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 54,
-    "total_views": 5674129,
+    "approved": 55,
+    "total_views": 5893229,
     "creators": 41,
-    "avg_views": 105076,
-    "avg_payout": 15.12,
-    "updated_at": "2026-12-05T10:14:43.000Z"
+    "avg_views": 107150,
+    "avg_payout": 15.52,
+    "updated_at": "2026-12-05T13:26:42.000Z"
   },
   "references": [
     "https://www.tiktok.com/@clipsbyburduli/video/7715280720243051828",
