@@ -1,0 +1,93 @@
+{
+  "id": "cr-119c41c6-dealhawk-real-clearance-hauls-near-you-u",
+  "title": "DealHawk — Real Clearance Hauls Near You (US)",
+  "url": "https://contentrewards.com/c/campaigns/119c41c6-3e2f-4791-8759-8d23d953fbf7",
+  "status": "open",
+  "brand": "DealHawk",
+  "streamer": null,
+  "category": "saving",
+  "language": null,
+  "description": "DH_CR_EN_Dec2026 · Clip real member hauls from DealHawk, the app that finds in-store clearance at 10 chains near you. Send viewers to dealhawkpro.io/hauls: 50% off the first month. Earn $1.15 CPM + 30% recurring affiliate pay. US audience (70%+). Manual review.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.15,
+    "min_payout": 3.45,
+    "max_payout_per_clip": 125.0,
+    "min_views": 3000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.15,
+        "min_payout": 3.45,
+        "max_payout_per_clip": 125.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.15,
+        "min_payout": 3.45,
+        "max_payout_per_clip": 125.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.15,
+        "min_payout": 3.45,
+        "max_payout_per_clip": 125.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-05"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-05",
+  "cr_id": "119c41c6-3e2f-4791-8759-8d23d953fbf7",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-05T00:23:38.000Z",
+  "brief_hash": "7cd9cbdb5aa290cd"
+}
