@@ -1,0 +1,87 @@
+{
+  "id": "cr-3af138f6-charlie-crown-i-don-t-hate-you-sad-movie",
+  "title": "Charlie Crown - I Don't Hate You | Sad Movie Edits",
+  "url": "https://contentrewards.com/c/campaigns/3af138f6-0852-467c-8d26-c957efe9211d",
+  "status": "open",
+  "brand": "Heavyspin",
+  "streamer": null,
+  "category": "sound-campaign",
+  "language": null,
+  "description": "Get paid per view to clip Charlie Crown's \"I Don't Hate You\" on TikTok + IG. $1 per 1K views, up to $150 a video. Electronic pop about loving someone who already left. Heartbreak movie and TV edits, reality TV, sad anime, lyric edits. Official sound only. Full brief: heavyspinhq.com/brief/idhy",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 150.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-05"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-05",
+  "cr_id": "3af138f6-0852-467c-8d26-c957efe9211d",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-05T05:44:40.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-05T05:03:21.000Z",
+  "brief_hash": "1230c476cfbc5b7f"
+}

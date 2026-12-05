@@ -51,8 +51,8 @@
         "max_payout_per_clip": 300.0
       },
       "youtube": {
-        "rate_per_1k": 1.5,
-        "min_payout": 1.5,
+        "rate_per_1k": 1.0,
+        "min_payout": 1.75,
         "max_payout_per_clip": 300.0
       }
     },
@@ -60,7 +60,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 6780.19,
+    "remaining": 5547.76,
     "currency": "USD",
     "updated_at": "2026-12-05"
   },
@@ -90,12 +90,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 155,
-    "total_views": 2062873,
-    "creators": 45,
-    "avg_views": 13309,
-    "avg_payout": 20.77,
-    "updated_at": "2026-12-05T01:48:43.000Z"
+    "approved": 251,
+    "total_views": 2822190,
+    "creators": 55,
+    "avg_views": 11244,
+    "avg_payout": 17.74,
+    "updated_at": "2026-12-05T07:36:40.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=rUtQH6_J1Ps",

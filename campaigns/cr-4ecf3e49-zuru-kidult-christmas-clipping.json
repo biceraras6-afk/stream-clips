@@ -50,9 +50,9 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 10000.0,
+    "remaining": 5606.5,
     "currency": "USD",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-12-05"
   },
   "deadline": null,
   "submission": {
@@ -80,14 +80,20 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 0,
-    "total_views": 0,
-    "creators": 0,
-    "avg_views": null,
-    "avg_payout": null,
-    "updated_at": null
+    "approved": 206,
+    "total_views": 2942033,
+    "creators": 47,
+    "avg_views": 14282,
+    "avg_payout": 21.33,
+    "updated_at": "2026-12-05T07:36:38.000Z"
   },
-  "references": [],
+  "references": [
+    "https://www.instagram.com/reel/DgYRk5yBu0M/",
+    "https://www.instagram.com/reel/DgOePM1PO61/",
+    "https://www.tiktok.com/@mochiimi.w/video/7713712271398030606",
+    "https://www.tiktok.com/@shannydoeseverything/video/7713832595020123406",
+    "https://www.tiktok.com/@myminiunbox/video/7715553840279424269"
+  ],
   "locked_references": null,
   "launched_at": "2026-11-25T13:17:13.000Z",
   "flags": {
