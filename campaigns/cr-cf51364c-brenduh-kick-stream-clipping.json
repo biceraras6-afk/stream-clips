@@ -62,7 +62,7 @@
   },
   "budget": {
     "total": 1500.0,
-    "remaining": 900.82,
+    "remaining": 860.78,
     "currency": "USD",
     "updated_at": "2026-12-05"
   },
@@ -93,11 +93,11 @@
   "content_rules": {},
   "stats": {
     "approved": 42,
-    "total_views": 1282691,
+    "total_views": 1366010,
     "creators": 19,
-    "avg_views": 30540,
-    "avg_payout": 14.27,
-    "updated_at": "2026-12-05T13:26:43.000Z"
+    "avg_views": 32524,
+    "avg_payout": 15.22,
+    "updated_at": "2026-12-05T16:08:39.000Z"
   },
   "references": [
     "https://x.com/clipbyjuni/status/2128776881050886271",

@@ -29,7 +29,12 @@
   "links": null,
   "disclosure": null,
   "rules": {
-    "do": [],
+    "do": [
+      "Use the provided footage",
+      "Include the approved Joey logo with its warning label",
+      "Tag both Joey and Streetbike Tommy",
+      "Generate authentic organic views only"
+    ],
     "dont": []
   },
   "overlays_allowed": null,
@@ -51,9 +56,9 @@
   },
   "budget": {
     "total": 2500.0,
-    "remaining": 2500.0,
+    "remaining": 1618.95,
     "currency": "USD",
-    "updated_at": "2026-11-18"
+    "updated_at": "2026-12-05"
   },
   "deadline": null,
   "submission": {
@@ -68,46 +73,31 @@
   "notes": null,
   "captured_at": "2026-11-18",
   "cr_id": "c78dfc62-45dc-45cd-896c-75b63a4f674c",
-  "guidelines": "$4f",
-  "requires_application": true,
+  "guidelines": "",
+  "requires_application": false,
   "requirements": {
     "oauthRequired": null,
     "oauthPlatforms": null,
-    "linkInBio": false,
-    "brandLogo": false,
-    "faceOnCamera": false,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
     "preApproval": true,
-    "draftCaptionRequired": true
+    "draftCaptionRequired": null
   },
-  "content_rules": {
-    "audio": {
-      "clearSpeech": false
-    },
-    "branding": {
-      "logoRequired": false
-    },
-    "content": {
-      "noExplicit": false
-    },
-    "faceOnCamera": false,
-    "sound": {
-      "keepOriginalAudio": false,
-      "mustUseProvided": false
-    },
-    "video": {
-      "wellLit": false
-    }
-  },
+  "content_rules": {},
   "stats": {
-    "approved": 0,
-    "total_views": 0,
-    "creators": 0,
-    "avg_views": null,
-    "avg_payout": null,
-    "updated_at": null
+    "approved": 212,
+    "total_views": 466135,
+    "creators": 122,
+    "avg_views": 2199,
+    "avg_payout": 4.16,
+    "updated_at": "2026-12-05T16:04:36.000Z"
   },
-  "references": [],
-  "locked_references": 4,
+  "references": [
+    "https://www.instagram.com/reel/DgarnWssfis/",
+    "https://www.instagram.com/reel/DgiCd6pBkx9/"
+  ],
+  "locked_references": null,
   "launched_at": "2026-11-18T20:44:51.000Z",
   "flags": {
     "gambling": false,
@@ -115,6 +105,6 @@
     "adult": false,
     "political": false
   },
-  "brief_hash": "42a7d5ceac264b42",
+  "brief_hash": "8b7e953bca3111bb",
   "enriched": true
 }

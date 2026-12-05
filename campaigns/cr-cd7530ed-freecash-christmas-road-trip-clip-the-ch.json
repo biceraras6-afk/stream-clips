@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 9176.22,
+    "remaining": 9119.39,
     "currency": "USD",
     "updated_at": "2026-12-05"
   },
@@ -87,11 +87,11 @@
   "content_rules": {},
   "stats": {
     "approved": 1044,
-    "total_views": 543924,
+    "total_views": 576400,
     "creators": 326,
-    "avg_views": 521,
-    "avg_payout": 0.79,
-    "updated_at": "2026-12-05T13:26:38.000Z"
+    "avg_views": 552,
+    "avg_payout": 0.84,
+    "updated_at": "2026-12-05T16:06:38.000Z"
   },
   "references": [
     "https://www.tiktok.com/@getttheroblox/video/7714987100474543367",
