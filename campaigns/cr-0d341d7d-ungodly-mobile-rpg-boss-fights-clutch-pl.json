@@ -6,7 +6,7 @@
   "brand": "Neuvant",
   "streamer": null,
   "category": "gaming",
-  "language": null,
+  "language": "en",
   "description": "UnGodly just launched worldwide. From the creator of Star Wars: Galaxy of Heroes comes a dark fantasy RPG where one hero swap can turn a boss fight. Clip the moment worth replaying. Earn up to $175 per clip, with a chance at a $500 bonus for passing 1M eligible views.",
   "source": {
     "type": "vod",
@@ -54,9 +54,9 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 2000.0,
+    "remaining": 1454.66,
     "currency": "USD",
-    "updated_at": "2026-11-18"
+    "updated_at": "2026-12-06"
   },
   "deadline": null,
   "submission": {
@@ -71,7 +71,7 @@
   "notes": null,
   "captured_at": "2026-11-18",
   "cr_id": "0d341d7d-e390-4807-9149-9b5294dff3e6",
-  "guidelines": "$4d",
+  "guidelines": "$a1",
   "requires_application": true,
   "requirements": {
     "oauthRequired": null,
@@ -102,12 +102,12 @@
     }
   },
   "stats": {
-    "approved": 0,
-    "total_views": 0,
-    "creators": 0,
-    "avg_views": null,
-    "avg_payout": null,
-    "updated_at": "2026-11-18T19:14:08.000Z"
+    "approved": 922,
+    "total_views": 385776,
+    "creators": 169,
+    "avg_views": 418,
+    "avg_payout": 0.59,
+    "updated_at": "2026-12-06T10:10:38.000Z"
   },
   "references": [],
   "locked_references": 5,
@@ -118,6 +118,6 @@
     "adult": false,
     "political": false
   },
-  "brief_hash": "483043cf6c49a8e7",
+  "brief_hash": "82af852cdeed5fe7",
   "enriched": true
 }
