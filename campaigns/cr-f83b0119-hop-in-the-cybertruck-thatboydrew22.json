@@ -1,0 +1,93 @@
+{
+  "id": "cr-f83b0119-hop-in-the-cybertruck-thatboydrew22",
+  "title": "Hop In The Cybertruck — ThatBoyDrew22",
+  "url": "https://contentrewards.com/c/campaigns/f83b0119-767b-4232-90fa-8468e4bdceba",
+  "status": "open",
+  "brand": "ClipNest",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Create and post engaging short-form videos promoting ThatBoyDrew22's song \"Hop In The Cybertruck.\" Use movie edits, memes, dance and vibe edits, music edits, anime edits, and other creative formats to help push the song across social media.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "x"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 7.0,
+    "max_payout_per_clip": 150.0,
+    "min_views": 7000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 7.0,
+        "max_payout_per_clip": 150.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 7.0,
+        "max_payout_per_clip": 150.0
+      },
+      "x": {
+        "rate_per_1k": 1.0,
+        "min_payout": 7.0,
+        "max_payout_per_clip": 150.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-06"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-06",
+  "cr_id": "f83b0119-767b-4232-90fa-8468e4bdceba",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-06T07:24:41.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-06T06:50:28.000Z",
+  "brief_hash": "276cc3d3dd457ab5"
+}
