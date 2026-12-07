@@ -1,0 +1,117 @@
+{
+  "id": "cr-0e043eaf-vibe-city-br-matreshka-ru-tiktok",
+  "title": "Vibe City BR + Matreshka RU | TikTok",
+  "url": "https://contentrewards.com/c/campaigns/0e043eaf-a777-4990-80e1-81eaff64835f",
+  "status": "open",
+  "brand": "UGC ninja",
+  "streamer": null,
+  "category": "gaming",
+  "language": null,
+  "description": "Post TikTok videos for one of two mobile RP games: Vibe City (Brazil, Portuguese) or Matreshka RP (Russia and CIS, Russian). Create a new TikTok account for the project: it goes to the client after the campaign. Real gameplay only, promo code mid-video and in the caption. Read the brief first.",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Create a new TikTok account for the project",
+      "Use real gameplay only",
+      "Put promo code mid-video and in the caption"
+    ],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 2.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-07"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-07",
+  "cr_id": "0e043eaf-a777-4990-80e1-81eaff64835f",
+  "guidelines": "$a1",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 1,
+  "launched_at": "2026-12-07T10:27:15.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "8d51a5d8421502b8",
+  "enriched": true
+}

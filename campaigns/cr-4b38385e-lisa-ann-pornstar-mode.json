@@ -1,0 +1,128 @@
+{
+  "id": "cr-4b38385e-lisa-ann-pornstar-mode",
+  "title": "Lisa Ann Pornstar Mode",
+  "url": "https://contentrewards.com/c/campaigns/4b38385e-fac5-41d0-add1-df583ad6d208",
+  "status": "open",
+  "brand": "OhChat Marketing",
+  "streamer": "Lisa Ann",
+  "category": "adult",
+  "language": null,
+  "description": "Clips promoting Lisa Ann Pornstar Mode on OhChat",
+  "source": null,
+  "platforms": [
+    "facebook",
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 0.01,
+    "max_payout_per_clip": 200.0,
+    "min_views": 5,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 0.01,
+        "max_payout_per_clip": 200.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 0.01,
+        "max_payout_per_clip": 200.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 0.01,
+        "max_payout_per_clip": 200.0
+      },
+      "x": {
+        "rate_per_1k": 2.0,
+        "min_payout": 0.01,
+        "max_payout_per_clip": 200.0
+      },
+      "facebook": {
+        "rate_per_1k": 2.0,
+        "min_payout": 0.01,
+        "max_payout_per_clip": 200.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 987.7,
+    "currency": "USD",
+    "updated_at": "2026-12-07"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-07",
+  "cr_id": "4b38385e-fac5-41d0-add1-df583ad6d208",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 16,
+    "total_views": 5662,
+    "creators": 14,
+    "avg_views": 354,
+    "avg_payout": 0.77,
+    "updated_at": "2026-12-07T13:40:37.000Z"
+  },
+  "references": [
+    "https://x.com/dorcas_edoo_/status/2129913799876489247",
+    "https://www.tiktok.com/@tdctrades07/video/7716515015829818644",
+    "https://x.com/tuyhca0077/status/2129908034810020187",
+    "https://x.com/lidbn94689316/status/2129896077352415653",
+    "https://x.com/cryptoyeti_1/status/2129914363926495466",
+    "https://x.com/S123321liia/status/2129916978953629799",
+    "https://x.com/n2mkt22/status/2129906703324131381",
+    "https://www.youtube.com/watch?v=VTBfh_B6oB0"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-07T10:43:00.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": true,
+    "political": false
+  },
+  "brief_hash": "83b1656a02fd4951",
+  "enriched": true
+}

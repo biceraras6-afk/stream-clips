@@ -1,0 +1,105 @@
+{
+  "id": "cr-ee32e12c-gains-trading-app-tier-1-tiktok-ig",
+  "title": "Gains | Trading App | Tier-1 | TikTok + IG",
+  "url": "https://contentrewards.com/c/campaigns/ee32e12c-e8e3-4450-9107-92166315036c",
+  "status": "open",
+  "brand": "UGC ninja",
+  "streamer": null,
+  "category": "crypto",
+  "language": null,
+  "description": "Make native, phone-shot TikToks and Reels about trading on Gains (gains.trade). Two formats: selfie reaction + caption videos, or photo slideshows. Use our raw hook clips or ready creatives. English only, Tier-1 audience (not US). Paid per 1,000 views.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 2.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 100.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-07"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-07",
+  "cr_id": "ee32e12c-e8e3-4450-9107-92166315036c",
+  "guidelines": "English only. Audience must be Tier-1 (UK, Canada, Australia, NZ, Ireland, Western Europe). Not US: Gains is not available there.\n\"Gains\" must appear in the on-screen caption AND in the post description.\nRefer to it with trading context: \"trading on Gains\", \"my Gains trades\".\nRaw, phone-shot, native look. No ad look.\nLarge white on-screen text with a thin shadow, inside the safe zone.\nAdd a trending sound inside the app when posting.\nDescription: mention Gains + #gainsmove1 + relevant hashtags (on Instagram max 5 hashtags total).\nNo profit promises, no \"get rich quick\". Keep any numbers realistic.\nNo drugs, alcohol, politics, religion, violence, profanity.\nReferences show other apps: copy the format only, never their app names.\nKeep posts live for at least 30 days.\nFull brief with caption examples is in Reference materials.",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 1,
+  "launched_at": "2026-12-07T10:33:30.000Z",
+  "brief_hash": "29f01624572a2af0"
+}
