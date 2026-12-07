@@ -1,0 +1,87 @@
+{
+  "id": "cr-0af27ccd-gracenote-hey-june-the-vto",
+  "title": "Gracenote |  Hey June!  |  The VTO ",
+  "url": "https://contentrewards.com/c/campaigns/0af27ccd-2767-4c88-969c-f18d6182aa53",
+  "status": "open",
+  "brand": "CLIP LOOM",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Edit viral clips showcasing Gracenote, Hey June!, and The VTO. Capture their wildest live moments, best music hooks, and female-fronted band energy. Use catchy Taglish titles with localized hooks. Target 80%+ PH traffic across Facebook and TikTok.",
+  "source": null,
+  "platforms": [
+    "facebook",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.8,
+    "min_payout": 1.6,
+    "max_payout_per_clip": 80.0,
+    "min_views": 2000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.8,
+        "min_payout": 1.6,
+        "max_payout_per_clip": 80.0
+      },
+      "facebook": {
+        "rate_per_1k": 0.8,
+        "min_payout": 1.6,
+        "max_payout_per_clip": 80.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1050.0,
+    "remaining": 1050.0,
+    "currency": "USD",
+    "updated_at": "2026-12-07"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-07",
+  "cr_id": "0af27ccd-2767-4c88-969c-f18d6182aa53",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-07T05:00:35.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-07T04:47:43.000Z",
+  "brief_hash": "e89be22d9fe6be81"
+}
