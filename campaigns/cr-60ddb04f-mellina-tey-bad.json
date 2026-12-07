@@ -1,0 +1,81 @@
+{
+  "id": "cr-60ddb04f-mellina-tey-bad",
+  "title": "Mellina Tey - \"Bad\"",
+  "url": "https://contentrewards.com/c/campaigns/60ddb04f-435a-49de-bd21-347d093894e2",
+  "status": "open",
+  "brand": "Ferva Music",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Mellina Tey's new dark R&B single \"Bad\" to your content. Best fits: pole and dance, gym lifts and PRs, obsessed-couple film/TV edits, glow-ups and red-flag POVs. Use the official sound from the chorus, put \"Bad – Mellina Tey\" on screen. Obsessed. Dark, saucy energy. ",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 200.0,
+    "min_views": 5000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 200.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-07"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-07",
+  "cr_id": "60ddb04f-435a-49de-bd21-347d093894e2",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": true,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-07T16:31:33.000Z",
+  "brief_hash": "88b1bee92bc031fa"
+}

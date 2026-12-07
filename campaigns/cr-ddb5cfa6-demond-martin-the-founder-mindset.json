@@ -1,0 +1,93 @@
+{
+  "id": "cr-ddb5cfa6-demond-martin-the-founder-mindset",
+  "title": "Demond Martin — The Founder Mindset",
+  "url": "https://contentrewards.com/c/campaigns/ddb5cfa6-8262-486b-95e0-e92cca541eda",
+  "status": "open",
+  "brand": "Wellwithall",
+  "streamer": null,
+  "category": "business",
+  "language": null,
+  "description": "Turn powerful moments from Demond Martin's conversation on The Founder Mindset into engaging short-form content. Highlight entrepreneurship, leadership, vulnerability, health equity, and purpose-driven success. Create compelling clips that inspire, educate, and spark meaningful conversations.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 200.0,
+    "min_views": 2500,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 200.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 200.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 200.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-07"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-07",
+  "cr_id": "ddb5cfa6-8262-486b-95e0-e92cca541eda",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": true,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-07T19:03:55.000Z",
+  "brief_hash": "ab68c86b45e6f5b9"
+}
