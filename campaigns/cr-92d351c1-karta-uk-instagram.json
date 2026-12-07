@@ -1,0 +1,99 @@
+{
+  "id": "cr-92d351c1-karta-uk-instagram",
+  "title": "Karta UK | Instagram",
+  "url": "https://contentrewards.com/c/campaigns/92d351c1-4af0-4357-964a-b42132e581b1",
+  "status": "open",
+  "brand": "UGC ninja",
+  "streamer": null,
+  "category": "crypto",
+  "language": null,
+  "description": "Post Instagram Reels about Karta, a card for people paid in USDC: top up, tap with Apple Pay, done. Use our ready-to-post videos or make your own from the brief. At least 40% of your audience must be in the UK. British English only. Karta must be in every video and caption with #kartamove1.",
+  "source": null,
+  "platforms": [
+    "instagram"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.5,
+    "min_payout": 1.5,
+    "max_payout_per_clip": 100.0,
+    "min_views": 1000,
+    "per_platform": {
+      "instagram": {
+        "rate_per_1k": 1.5,
+        "min_payout": 1.5,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-07"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-07",
+  "cr_id": "92d351c1-4af0-4357-964a-b42132e581b1",
+  "guidelines": "Read the full brief before posting:\nInstagram Reels only. At least 40% of your account's audience must be from the UK\nBritish English only. Videos must feel like a real person's life, never like an ad\nPost a ready-to-post video from the brief with your own caption, or make your own in one of the 4 directions\nKarta must be in every video (a spend screenshot or \"it's Karta btw\") and in the caption. Never put Karta in the hook\nCaption: #kartamove1 + 3-4 hashtags. Example: it's Karta btw 💳 #kartamove1 #fyp #usdc #cryptocard\nAdd trending music in the Instagram app when publishing. Keep every video live for at least 30 days\nUse only our screenshots. Do not film the Karta app or any other app. No logos of other brands\nNever say: bank, crypto bank, debit card, Visa, no KYC, spend your crypto, works anywhere, cashback, scam, country names\nCall Karta a card, not a bank. Only USDC, never USDT\nNo drugs, porn, politics or profanity",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": false,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": false,
+    "draftCaptionRequired": false
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 2,
+  "launched_at": "2026-12-07T10:14:37.000Z",
+  "brief_hash": "c4701c00257b6476"
+}
