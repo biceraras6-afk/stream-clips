@@ -56,9 +56,9 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 8386.94,
+    "remaining": 7964.85,
     "currency": "USD",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   "deadline": null,
   "submission": {
@@ -86,15 +86,15 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 1481,
-    "total_views": 1040477,
-    "creators": 420,
-    "avg_views": 703,
-    "avg_payout": 1.09,
-    "updated_at": "2026-12-06T22:06:40.000Z"
+    "approved": 1733,
+    "total_views": 1349124,
+    "creators": 475,
+    "avg_views": 778,
+    "avg_payout": 1.17,
+    "updated_at": "2026-12-07T01:46:38.000Z"
   },
   "references": [
-    "https://www.tiktok.com/@cl1ppertart/video/7716028400456011028"
+    "https://www.tiktok.com/@4worktuyiforgegui/video/7715656066180074759"
   ],
   "locked_references": null,
   "launched_at": "2026-12-02T05:43:45.000Z",
