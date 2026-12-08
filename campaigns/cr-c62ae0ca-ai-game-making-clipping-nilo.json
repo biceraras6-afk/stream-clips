@@ -10,6 +10,7 @@
   "description": "Create original, engaging short-form videos clipping Nilo, an AI that makes games. Easy Virality. Earn Big.\n\n",
   "source": null,
   "platforms": [
+    "instagram",
     "tiktok",
     "youtube"
   ],
@@ -44,13 +45,18 @@
         "rate_per_1k": 0.85,
         "min_payout": 0.85,
         "max_payout_per_clip": 300.0
+      },
+      "instagram": {
+        "rate_per_1k": 0.7,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 300.0
       }
     },
     "geo_priced": false
   },
   "budget": {
     "total": 3000.0,
-    "remaining": 2001.82,
+    "remaining": 2001.72,
     "currency": "USD",
     "updated_at": "2026-12-08"
   },
@@ -81,11 +87,11 @@
   "content_rules": {},
   "stats": {
     "approved": 452,
-    "total_views": 1083731,
+    "total_views": 1083887,
     "creators": 49,
     "avg_views": 2398,
     "avg_payout": 2.21,
-    "updated_at": "2026-12-08T13:38:47.000Z"
+    "updated_at": "2026-12-08T16:16:35.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=TwBN4z5CpzI",

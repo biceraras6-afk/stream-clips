@@ -1,0 +1,87 @@
+{
+  "id": "cr-cb3c9d3d-trading-app-ugc-4-per-1k-views-clips-pro",
+  "title": "Trading app UGC: $4 per 1K views, clips provided",
+  "url": "https://contentrewards.com/c/campaigns/cb3c9d3d-4e84-4b63-84e6-939f8a646a27",
+  "status": "open",
+  "brand": "Phoenix",
+  "streamer": null,
+  "category": "finance",
+  "language": null,
+  "description": "Phoenix (phoenix.trade) is an app for trading crypto, stocks, gold and currencies 24/7 with leverage. Make a 20 to 40 second vertical video: talk to camera or go faceless with a screen recording. Clips provided, or record your own in a minute. No account or trading experience needed.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 4.0,
+    "min_payout": 6.0,
+    "max_payout_per_clip": 100.0,
+    "min_views": 1500,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 4.0,
+        "min_payout": 6.0,
+        "max_payout_per_clip": 100.0
+      },
+      "instagram": {
+        "rate_per_1k": 4.0,
+        "min_payout": 6.0,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-08"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-08",
+  "cr_id": "cb3c9d3d-4e84-4b63-84e6-939f8a646a27",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-08T15:40:42.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-08T15:17:48.000Z",
+  "brief_hash": "8b7ef50231b8b40f"
+}
