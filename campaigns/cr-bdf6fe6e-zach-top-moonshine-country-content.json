@@ -1,0 +1,110 @@
+{
+  "id": "cr-bdf6fe6e-zach-top-moonshine-country-content",
+  "title": "Zach Top | 'Moonshine' - (Country Content)",
+  "url": "https://contentrewards.com/c/campaigns/bdf6fe6e-8d97-4930-b5ed-45f66fb429f1",
+  "status": "open",
+  "brand": "The Clip Ship",
+  "streamer": "Zach Top",
+  "category": "entertainment",
+  "language": null,
+  "description": "Seed Zach Top’s “Moonshine” across dancing videos, cowboy movie clips and aesthetic country content. Every post needs the official sound, because sound usage is what this campaign is measured on.",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Use official sound for every post",
+      "Feature dancing videos, cowboy movie clips, or aesthetic country content"
+    ],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 5.0,
+    "max_payout_per_clip": 300.0,
+    "min_views": 5000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 300.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 300.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.0,
+        "min_payout": 5.0,
+        "max_payout_per_clip": 300.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 4144.0,
+    "remaining": 4144.0,
+    "currency": "USD",
+    "updated_at": "2026-12-08"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-08",
+  "cr_id": "bdf6fe6e-8d97-4930-b5ed-45f66fb429f1",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-08T00:02:37.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-07T23:22:29.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "d653fbdf4d2d46e6",
+  "enriched": true
+}

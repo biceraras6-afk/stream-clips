@@ -1,0 +1,81 @@
+{
+  "id": "cr-cced844f-keepninja-gallery-cleaner",
+  "title": "KeepNinja: Gallery Cleaner",
+  "url": "https://contentrewards.com/c/campaigns/cced844f-7d57-4c7e-b57b-8ab0d4b2ba9d",
+  "status": "open",
+  "brand": "SingularityPoints",
+  "streamer": null,
+  "category": "mobile-app",
+  "language": null,
+  "description": "Make a short demo of KeepNinja on your own phone: probably the most secure and non-greedy (borders on being 100% free) mobile application for cleaning and organizing your gallery on Android and iOS, while still packed with features and customizations.",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 3.5,
+    "min_payout": 20.0,
+    "max_payout_per_clip": 200.0,
+    "min_views": 5714,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 3.5,
+        "min_payout": 20.0,
+        "max_payout_per_clip": 200.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-08"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-08",
+  "cr_id": "cced844f-7d57-4c7e-b57b-8ab0d4b2ba9d",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-08T00:00:36.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-07T22:03:54.000Z",
+  "brief_hash": "467dff22a3db27ed"
+}

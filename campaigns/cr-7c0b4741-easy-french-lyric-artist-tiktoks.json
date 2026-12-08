@@ -1,0 +1,81 @@
+{
+  "id": "cr-7c0b4741-easy-french-lyric-artist-tiktoks",
+  "title": "[EASY $$] FRENCH LYRIC/ARTIST TIKTOKS",
+  "url": "https://contentrewards.com/c/campaigns/7c0b4741-e5d0-47e3-a7a2-0ff3d9954af0",
+  "status": "open",
+  "brand": "Duetti",
+  "streamer": null,
+  "category": "music",
+  "language": null,
+  "description": "Get paid $$$$ for posting lyric and/or artist content for Koba LaD's song Helsinki!",
+  "source": null,
+  "platforms": [
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.25,
+    "min_payout": 1.25,
+    "max_payout_per_clip": 100.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.25,
+        "min_payout": 1.25,
+        "max_payout_per_clip": 100.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-08"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-08",
+  "cr_id": "7c0b4741-e5d0-47e3-a7a2-0ff3d9954af0",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": "2026-12-08T00:00:37.000Z"
+  },
+  "references": [],
+  "locked_references": null,
+  "launched_at": "2026-12-07T22:37:53.000Z",
+  "brief_hash": "7dc61fd5df204cbf"
+}
