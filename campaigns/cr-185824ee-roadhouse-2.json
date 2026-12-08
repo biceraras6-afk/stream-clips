@@ -1,0 +1,91 @@
+{
+  "id": "cr-185824ee-roadhouse-2",
+  "title": "Roadhouse 2 ",
+  "url": "https://contentrewards.com/c/campaigns/185824ee-0b54-4f7b-8edd-fcccb1d68506",
+  "status": "open",
+  "brand": "Clouted",
+  "streamer": null,
+  "category": "movie-tv-show",
+  "language": null,
+  "description": "Jake Gyllenhaal returns as Elwood Dalton, leaving the Florida Keys to find his missing former mentor. His search takes him around the world and pulls him into a deadly underground fighting tournament.\n",
+  "source": null,
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "format": null,
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": null,
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.0,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 250.0,
+    "min_views": 1000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.0,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 250.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 2750.0,
+    "remaining": 2744.66,
+    "currency": "USD",
+    "updated_at": "2026-12-08"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-08",
+  "cr_id": "185824ee-0b54-4f7b-8edd-fcccb1d68506",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 4,
+    "total_views": 4896,
+    "creators": 4,
+    "avg_views": 1224,
+    "avg_payout": 1.33,
+    "updated_at": "2026-12-08T13:26:50.000Z"
+  },
+  "references": [
+    "https://www.tiktok.com/@harry.david205/video/7716897642462153992",
+    "https://www.tiktok.com/@elitepicks7777/video/7716905189336222998",
+    "https://www.tiktok.com/@jonesmarks75/video/7716904019326799105"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-08T11:21:58.000Z",
+  "brief_hash": "b4ff978a59b0330f"
+}

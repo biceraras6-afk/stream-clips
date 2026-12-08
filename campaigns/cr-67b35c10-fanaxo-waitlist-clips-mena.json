@@ -1,0 +1,130 @@
+{
+  "id": "cr-67b35c10-fanaxo-waitlist-clips-mena",
+  "title": "Fanaxo - waitlist clips (MENA)",
+  "url": "https://contentrewards.com/c/campaigns/67b35c10-5405-40ea-8491-2ce647891d2e",
+  "status": "open",
+  "brand": "Fanaxo",
+  "streamer": null,
+  "category": "business",
+  "language": null,
+  "description": "Cut clips from our source videos and post them on your own TikTok, Instagram or YouTube. The call to action is the waitlist - there is no app to download yet. We want Gulf and wider MENA audiences, English or Arabic. Read the brief and rules R1-R12 before your first upload.",
+  "source": {
+    "type": "vod",
+    "urls": [],
+    "permission_quote": "Cut clips from our source videos and post them on your own TikTok, Instagram or YouTube."
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 2.5,
+    "min_payout": 1.0,
+    "max_payout_per_clip": 40.0,
+    "min_views": 400,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 2.5,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 40.0
+      },
+      "instagram": {
+        "rate_per_1k": 2.5,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 40.0
+      },
+      "youtube": {
+        "rate_per_1k": 2.5,
+        "min_payout": 1.0,
+        "max_payout_per_clip": 40.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 1000.0,
+    "remaining": 1000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-08"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": true,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-08",
+  "cr_id": "67b35c10-5405-40ea-8491-2ce647891d2e",
+  "guidelines": "$a1",
+  "requires_application": true,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": true,
+    "brandLogo": false,
+    "faceOnCamera": false,
+    "preApproval": true,
+    "draftCaptionRequired": true
+  },
+  "content_rules": {
+    "audio": {
+      "clearSpeech": false
+    },
+    "branding": {
+      "logoRequired": false
+    },
+    "content": {
+      "noExplicit": false
+    },
+    "faceOnCamera": false,
+    "sound": {
+      "keepOriginalAudio": false,
+      "mustUseProvided": false
+    },
+    "video": {
+      "wellLit": false
+    }
+  },
+  "stats": {
+    "approved": 0,
+    "total_views": 0,
+    "creators": 0,
+    "avg_views": null,
+    "avg_payout": null,
+    "updated_at": null
+  },
+  "references": [],
+  "locked_references": 6,
+  "launched_at": "2026-12-08T10:52:54.000Z",
+  "audience": "Gulf and wider MENA audiences",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "c63363bb25c64dff",
+  "enriched": true
+}
