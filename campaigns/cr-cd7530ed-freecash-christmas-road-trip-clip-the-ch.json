@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 7841.99,
+    "remaining": 7641.21,
     "currency": "USD",
     "updated_at": "2026-12-08"
   },
@@ -86,12 +86,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 2887,
-    "total_views": 1638157,
-    "creators": 687,
-    "avg_views": 567,
-    "avg_payout": 0.75,
-    "updated_at": "2026-12-08T01:46:38.000Z"
+    "approved": 2994,
+    "total_views": 1813390,
+    "creators": 703,
+    "avg_views": 606,
+    "avg_payout": 0.79,
+    "updated_at": "2026-12-08T04:24:37.000Z"
   },
   "references": [
     "https://www.tiktok.com/@4worktuyiforgegui/video/7715656066180074759",
