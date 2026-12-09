@@ -50,7 +50,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 8789.67,
+    "remaining": 8713.1,
     "currency": "USD",
     "updated_at": "2026-12-09"
   },
@@ -80,12 +80,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 88,
-    "total_views": 568401,
+    "approved": 100,
+    "total_views": 604239,
     "creators": 25,
-    "avg_views": 6459,
-    "avg_payout": 13.75,
-    "updated_at": "2026-12-09T19:28:02.000Z"
+    "avg_views": 6042,
+    "avg_payout": 12.87,
+    "updated_at": "2026-12-09T22:28:08.000Z"
   },
   "references": [
     "https://www.tiktok.com/@lilbrotoys/video/7716588542310255893",
