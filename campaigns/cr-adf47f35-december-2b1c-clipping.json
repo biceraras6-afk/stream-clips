@@ -4,17 +4,16 @@
   "url": "https://contentrewards.com/c/campaigns/adf47f35-32b1-4f0b-a858-6f7a32fac039",
   "status": "open",
   "brand": "YMH Studios",
-  "streamer": "2B1C",
+  "streamer": "2 Bears 1 Cave",
   "category": "comedy-podcast",
-  "language": null,
-  "description": "Clip the episode!!",
+  "language": "en",
+  "description": "All new Episode of 2B1C (Ep. 351)! \n1. Clip the best moments, \n2. Ensure your video contains a COMPLETE JOKE OR STORY. \n3. Add to the caption: 2 Bears 1 Cave Ep. 351 #2BearsWeekly\n4. Add link to episode to your Bio\n5. Post to TikTok or YouTube shorts",
   "source": {
     "type": "vod",
     "urls": [],
-    "permission_quote": "Clip the episode!!"
+    "permission_quote": "Clip the best moments"
   },
   "platforms": [
-    "instagram",
     "tiktok",
     "youtube"
   ],
@@ -24,11 +23,21 @@
     "aspect": null
   },
   "required_tags": null,
-  "hashtags": null,
-  "links": null,
+  "hashtags": [
+    "#2BearsWeekly"
+  ],
+  "links": [
+    "link to episode"
+  ],
   "disclosure": null,
   "rules": {
-    "do": [],
+    "do": [
+      "Clip the best moments",
+      "Ensure video contains a complete joke or story",
+      "Add '2 Bears 1 Cave Ep. 351 #2BearsWeekly' to caption",
+      "Add link to episode to your bio",
+      "Post to TikTok or YouTube Shorts"
+    ],
     "dont": []
   },
   "overlays_allowed": null,
@@ -45,11 +54,6 @@
         "min_payout": 5.0,
         "max_payout_per_clip": 150.0
       },
-      "instagram": {
-        "rate_per_1k": 1.0,
-        "min_payout": 5.0,
-        "max_payout_per_clip": 150.0
-      },
       "youtube": {
         "rate_per_1k": 1.0,
         "min_payout": 5.0,
@@ -60,9 +64,9 @@
   },
   "budget": {
     "total": 5000.0,
-    "remaining": 5000.0,
+    "remaining": 4376.79,
     "currency": "USD",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-09"
   },
   "deadline": null,
   "submission": {
@@ -90,14 +94,22 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 0,
-    "total_views": 0,
-    "creators": 0,
-    "avg_views": null,
-    "avg_payout": null,
-    "updated_at": "2026-11-30T19:28:10.000Z"
+    "approved": 41,
+    "total_views": 565332,
+    "creators": 26,
+    "avg_views": 13789,
+    "avg_payout": 15.2,
+    "updated_at": "2026-12-09T19:28:02.000Z"
   },
-  "references": [],
+  "references": [
+    "https://www.youtube.com/watch?v=YRlURWjOrII",
+    "https://www.youtube.com/watch?v=xkcYYyodWPo",
+    "https://www.youtube.com/watch?v=5BiucZmmjNE",
+    "https://www.youtube.com/watch?v=Rz5nSSR1Vs0",
+    "https://www.youtube.com/watch?v=hWoDZ1D-VH8",
+    "https://www.youtube.com/watch?v=lwZ9rltGGvY",
+    "https://www.youtube.com/watch?v=SdfEOu9Hj6s"
+  ],
   "locked_references": null,
   "launched_at": "2026-11-30T18:02:14.000Z",
   "flags": {
@@ -106,6 +118,6 @@
     "adult": false,
     "political": false
   },
-  "brief_hash": "68520c76488fa169",
+  "brief_hash": "1fafd8ada5112bb0",
   "enriched": true
 }
