@@ -62,7 +62,7 @@
     "total": 25000.0,
     "remaining": 25000.0,
     "currency": "USD",
-    "updated_at": "2026-12-08"
+    "updated_at": "2026-12-09"
   },
   "deadline": null,
   "submission": {
@@ -90,12 +90,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 16004,
-    "total_views": 231066219,
-    "creators": 2480,
-    "avg_views": 14438,
+    "approved": 16568,
+    "total_views": 253493137,
+    "creators": 2508,
+    "avg_views": 15300,
     "avg_payout": 0.0,
-    "updated_at": "2026-12-08T19:28:02.000Z"
+    "updated_at": "2026-12-09T01:42:59.000Z"
   },
   "references": [
     "https://www.tiktok.com/@precoreclips/video/7714835697944792333",
