@@ -60,7 +60,7 @@
   },
   "budget": {
     "total": 24000.0,
-    "remaining": 20729.67,
+    "remaining": 20667.04,
     "currency": "USD",
     "updated_at": "2026-12-10"
   },
@@ -91,15 +91,15 @@
   "content_rules": {},
   "stats": {
     "approved": 554,
-    "total_views": 3406368,
+    "total_views": 3457681,
     "creators": 218,
-    "avg_views": 6149,
-    "avg_payout": 5.9,
-    "updated_at": "2026-12-10T05:03:03.000Z"
+    "avg_views": 6241,
+    "avg_payout": 6.02,
+    "updated_at": "2026-12-10T08:28:03.000Z"
   },
   "references": [
-    "https://www.instagram.com/reel/Dgl4JmaJxxY/",
-    "https://www.instagram.com/reel/DgvWOCQPTPr/"
+    "https://www.instagram.com/reel/DgvWOCQPTPr/",
+    "https://www.instagram.com/reel/Dgl4JmaJxxY/"
   ],
   "locked_references": null,
   "launched_at": "2026-12-03T18:57:17.000Z",
