@@ -27,9 +27,7 @@
   "links": null,
   "disclosure": null,
   "rules": {
-    "do": [
-      "Clip the moment worth replaying"
-    ],
+    "do": [],
     "dont": []
   },
   "overlays_allowed": null,
@@ -56,7 +54,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1067.52,
+    "remaining": 1083.51,
     "currency": "USD",
     "updated_at": "2026-12-10"
   },
@@ -73,7 +71,7 @@
   "notes": null,
   "captured_at": "2026-11-18",
   "cr_id": "0d341d7d-e390-4807-9149-9b5294dff3e6",
-  "guidelines": "$a4",
+  "guidelines": "$a6",
   "requires_application": true,
   "requirements": {
     "oauthRequired": null,
@@ -104,12 +102,12 @@
     }
   },
   "stats": {
-    "approved": 1151,
-    "total_views": 613915,
-    "creators": 176,
-    "avg_views": 533,
+    "approved": 1126,
+    "total_views": 599345,
+    "creators": 175,
+    "avg_views": 532,
     "avg_payout": 0.81,
-    "updated_at": "2026-12-10T16:52:59.000Z"
+    "updated_at": "2026-12-10T19:52:59.000Z"
   },
   "references": [],
   "locked_references": 5,
@@ -120,6 +118,6 @@
     "adult": false,
     "political": false
   },
-  "brief_hash": "cb4588d10d0a7824",
+  "brief_hash": "550b0e84da614b78",
   "enriched": true
 }
