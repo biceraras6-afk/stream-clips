@@ -47,7 +47,7 @@
       },
       "instagram": {
         "rate_per_1k": 0.0,
-        "min_payout": 2.0,
+        "min_payout": 1.5,
         "max_payout_per_clip": 800.0
       },
       "youtube": {
@@ -60,9 +60,9 @@
   },
   "budget": {
     "total": 24000.0,
-    "remaining": 20900.58,
+    "remaining": 20858.72,
     "currency": "USD",
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-10"
   },
   "deadline": null,
   "submission": {
@@ -90,15 +90,16 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 551,
-    "total_views": 3224147,
-    "creators": 217,
-    "avg_views": 5851,
-    "avg_payout": 5.63,
-    "updated_at": "2026-12-09T22:28:13.000Z"
+    "approved": 554,
+    "total_views": 3349411,
+    "creators": 218,
+    "avg_views": 6046,
+    "avg_payout": 5.67,
+    "updated_at": "2026-12-10T02:08:00.000Z"
   },
   "references": [
-    "https://www.instagram.com/reel/Dgl4JmaJxxY/"
+    "https://www.instagram.com/reel/Dgl4JmaJxxY/",
+    "https://www.instagram.com/reel/DgvWOCQPTPr/"
   ],
   "locked_references": null,
   "launched_at": "2026-12-03T18:57:17.000Z",
