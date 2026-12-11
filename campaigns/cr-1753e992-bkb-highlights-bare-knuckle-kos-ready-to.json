@@ -71,9 +71,9 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 2000.0,
+    "remaining": 1727.63,
     "currency": "USD",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-11"
   },
   "deadline": null,
   "submission": {
@@ -81,7 +81,7 @@
     "window_minutes": 30
   },
   "requires_connected_account": null,
-  "prepost_review": true,
+  "prepost_review": false,
   "joined": false,
   "verified": null,
   "est_views": null,
@@ -96,19 +96,28 @@
     "linkInBio": null,
     "brandLogo": null,
     "faceOnCamera": null,
-    "preApproval": true,
+    "preApproval": false,
     "draftCaptionRequired": null
   },
   "content_rules": {},
   "stats": {
-    "approved": 0,
-    "total_views": 0,
-    "creators": 0,
-    "avg_views": null,
-    "avg_payout": null,
-    "updated_at": null
+    "approved": 145,
+    "total_views": 249918,
+    "creators": 98,
+    "avg_views": 1724,
+    "avg_payout": 1.88,
+    "updated_at": "2026-12-11T22:28:21.000Z"
   },
-  "references": [],
+  "references": [
+    "https://www.youtube.com/watch?v=i_qU7z67u3A",
+    "https://www.instagram.com/reel/DgrrmSKh84K/",
+    "https://www.youtube.com/watch?v=rkmErSdo3DI",
+    "https://x.com/onrulli_/status/2131324336745197959",
+    "https://x.com/jxtgolden/status/2130456356033544341",
+    "https://www.youtube.com/watch?v=Y1h3Ye_cxJo",
+    "https://www.tiktok.com/@fightgamehls_/video/7717351432109690126",
+    "https://www.youtube.com/watch?v=46R6oCRAGSw"
+  ],
   "locked_references": null,
   "launched_at": "2026-12-06T18:20:27.000Z",
   "flags": {
