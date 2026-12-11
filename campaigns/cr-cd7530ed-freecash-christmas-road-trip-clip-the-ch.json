@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 12500.0,
-    "remaining": 11119.9,
+    "remaining": 10862.77,
     "currency": "USD",
     "updated_at": "2026-12-11"
   },
@@ -86,21 +86,21 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 3711,
-    "total_views": 1278992,
-    "creators": 819,
-    "avg_views": 345,
-    "avg_payout": 0.37,
-    "updated_at": "2026-12-11T02:03:01.000Z"
+    "approved": 3683,
+    "total_views": 1393736,
+    "creators": 811,
+    "avg_views": 378,
+    "avg_payout": 0.44,
+    "updated_at": "2026-12-11T04:58:05.000Z"
   },
   "references": [
+    "https://www.instagram.com/reel/DgtBhM1hb9K/",
     "https://www.tiktok.com/@4worktuyiforgegui/video/7715656066180074759",
     "https://www.instagram.com/reel/DgsswiQuT79/",
+    "https://www.instagram.com/reel/Dgsg3T9poR5/",
     "https://www.instagram.com/reel/DgrdeeeRtZg/",
     "https://www.instagram.com/reel/DgpSEF1BlS0/",
-    "https://www.instagram.com/reel/DgsoKL1xY1R/",
-    "https://www.tiktok.com/@realsuperstarclips/video/7716972140460854548",
-    "https://www.instagram.com/reel/DgrREGYK5Oy/"
+    "https://www.instagram.com/reel/DgsoKL1xY1R/"
   ],
   "locked_references": null,
   "launched_at": "2026-12-02T05:43:45.000Z",
