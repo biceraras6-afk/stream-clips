@@ -54,7 +54,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1117.53,
+    "remaining": 1034.75,
     "currency": "USD",
     "updated_at": "2026-12-11"
   },
@@ -71,7 +71,7 @@
   "notes": null,
   "captured_at": "2026-11-18",
   "cr_id": "0d341d7d-e390-4807-9149-9b5294dff3e6",
-  "guidelines": "$a6",
+  "guidelines": "$a7",
   "requires_application": true,
   "requirements": {
     "oauthRequired": null,
@@ -103,11 +103,11 @@
   },
   "stats": {
     "approved": 1124,
-    "total_views": 581964,
+    "total_views": 625044,
     "creators": 175,
-    "avg_views": 518,
-    "avg_payout": 0.79,
-    "updated_at": "2026-12-11T14:02:56.000Z"
+    "avg_views": 556,
+    "avg_payout": 0.86,
+    "updated_at": "2026-12-11T16:53:03.000Z"
   },
   "references": [],
   "locked_references": 5,
@@ -118,6 +118,6 @@
     "adult": false,
     "political": false
   },
-  "brief_hash": "550b0e84da614b78",
+  "brief_hash": "957bab57630bb715",
   "enriched": true
 }
