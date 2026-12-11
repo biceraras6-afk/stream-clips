@@ -65,7 +65,7 @@
     "total": 8000.0,
     "remaining": 8000.0,
     "currency": "USD",
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-11"
   },
   "deadline": null,
   "submission": {
@@ -94,11 +94,11 @@
   "content_rules": {},
   "stats": {
     "approved": 20,
-    "total_views": 30885,
+    "total_views": 31093,
     "creators": 16,
-    "avg_views": 1544,
+    "avg_views": 1555,
     "avg_payout": 0.0,
-    "updated_at": "2026-12-10T22:33:00.000Z"
+    "updated_at": "2026-12-11T02:03:03.000Z"
   },
   "references": [
     "https://www.tiktok.com/@gampping/video/7717461514155724054",

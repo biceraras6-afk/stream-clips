@@ -31,14 +31,14 @@
   "payment": {
     "model": "cpm",
     "amount_per_post": null,
-    "rate_per_1k": 1.0,
-    "min_payout": 1.0,
+    "rate_per_1k": 1.25,
+    "min_payout": 1.25,
     "max_payout_per_clip": 300.0,
     "min_views": 1000,
     "per_platform": {
       "tiktok": {
-        "rate_per_1k": 1.0,
-        "min_payout": 1.0,
+        "rate_per_1k": 1.25,
+        "min_payout": 1.25,
         "max_payout_per_clip": 300.0
       },
       "youtube": {
@@ -47,8 +47,8 @@
         "max_payout_per_clip": 300.0
       },
       "instagram": {
-        "rate_per_1k": 0.7,
-        "min_payout": 1.0,
+        "rate_per_1k": 0.8,
+        "min_payout": 0.8,
         "max_payout_per_clip": 300.0
       }
     },
@@ -56,9 +56,9 @@
   },
   "budget": {
     "total": 3000.0,
-    "remaining": 1943.5,
+    "remaining": 1943.22,
     "currency": "USD",
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-11"
   },
   "deadline": null,
   "submission": {
@@ -87,11 +87,11 @@
   "content_rules": {},
   "stats": {
     "approved": 500,
-    "total_views": 1150004,
+    "total_views": 1150387,
     "creators": 53,
-    "avg_views": 2300,
+    "avg_views": 2301,
     "avg_payout": 2.11,
-    "updated_at": "2026-12-10T22:27:57.000Z"
+    "updated_at": "2026-12-11T02:03:01.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=TwBN4z5CpzI",
