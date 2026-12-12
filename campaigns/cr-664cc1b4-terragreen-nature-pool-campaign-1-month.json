@@ -94,17 +94,19 @@
   "content_rules": {},
   "stats": {
     "approved": 359,
-    "total_views": 965498,
+    "total_views": 1024158,
     "creators": 156,
-    "avg_views": 2689,
+    "avg_views": 2853,
     "avg_payout": 0.0,
-    "updated_at": "2026-12-12T16:28:04.000Z"
+    "updated_at": "2026-12-12T19:33:03.000Z"
   },
   "references": [
     "https://www.instagram.com/reel/Dgz5SqsRTd0/",
     "https://www.instagram.com/reel/Dgz3ij0h5OC/",
     "https://www.instagram.com/reel/DgxYT1lp-Bu/",
-    "https://www.youtube.com/watch?v=bpsuOkSnTQs"
+    "https://www.youtube.com/watch?v=bpsuOkSnTQs",
+    "https://www.youtube.com/watch?v=OaSLLt8Ug3A",
+    "https://www.youtube.com/watch?v=uhbVAlWwckI"
   ],
   "locked_references": null,
   "launched_at": "2026-12-09T18:44:13.000Z",

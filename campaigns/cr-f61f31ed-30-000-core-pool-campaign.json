@@ -1,0 +1,130 @@
+{
+  "id": "cr-f61f31ed-30-000-core-pool-campaign",
+  "title": "$30,000 CORE Pool Campaign",
+  "url": "https://contentrewards.com/c/campaigns/f61f31ed-09bf-4394-8309-4533cbebcabe",
+  "status": "open",
+  "brand": "Reach",
+  "streamer": "CORE",
+  "category": "streamer",
+  "language": null,
+  "description": "Get paid to clip the best/funniest moments from CORE content! ⬇️\n\nhttps://x.com/thecoreboys\nhttps://www.instagram.com/createownruneverything\nhttps://www.tiktok.com/@core\nhttps://www.youtube.com/@createownruneverything",
+  "source": {
+    "type": "channel",
+    "urls": [
+      "https://x.com/thecoreboys",
+      "https://www.instagram.com/createownruneverything",
+      "https://www.tiktok.com/@core",
+      "https://www.youtube.com/@createownruneverything"
+    ],
+    "permission_quote": "Get paid to clip the best/funniest moments from CORE content!"
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "pool",
+    "amount_per_post": null,
+    "rate_per_1k": 0.0,
+    "min_payout": null,
+    "max_payout_per_clip": null,
+    "min_views": null,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.0,
+        "min_payout": null,
+        "max_payout_per_clip": null
+      },
+      "instagram": {
+        "rate_per_1k": 0.0,
+        "min_payout": null,
+        "max_payout_per_clip": null
+      },
+      "x": {
+        "rate_per_1k": 0.0,
+        "min_payout": null,
+        "max_payout_per_clip": null
+      },
+      "youtube": {
+        "rate_per_1k": 0.0,
+        "min_payout": null,
+        "max_payout_per_clip": null
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 30000.0,
+    "remaining": 30000.0,
+    "currency": "USD",
+    "updated_at": "2026-12-12"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-12",
+  "cr_id": "f61f31ed-09bf-4394-8309-4533cbebcabe",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 141,
+    "total_views": 1675905,
+    "creators": 81,
+    "avg_views": 11886,
+    "avg_payout": 0.0,
+    "updated_at": "2026-12-12T19:32:59.000Z"
+  },
+  "references": [
+    "https://x.com/lvlpt1/status/2131424857007013918",
+    "https://x.com/StableUpdates/status/2131526369775390819",
+    "https://www.tiktok.com/@vortex_clips00/video/7718457559102917910",
+    "https://www.youtube.com/watch?v=ipqvbidv4s4",
+    "https://www.youtube.com/watch?v=IFaPmfvWxBU",
+    "https://www.youtube.com/watch?v=0EOTGpPtG5M",
+    "https://x.com/Draxerclips/status/2131505227064840292"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-11T15:59:01.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "885f875c7050a9d9",
+  "enriched": true
+}
