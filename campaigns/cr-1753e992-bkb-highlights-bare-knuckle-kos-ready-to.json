@@ -71,7 +71,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1694.29,
+    "remaining": 1690.67,
     "currency": "USD",
     "updated_at": "2026-12-12"
   },
@@ -102,11 +102,11 @@
   "content_rules": {},
   "stats": {
     "approved": 154,
-    "total_views": 281129,
+    "total_views": 284579,
     "creators": 101,
-    "avg_views": 1826,
-    "avg_payout": 1.99,
-    "updated_at": "2026-12-12T10:38:01.000Z"
+    "avg_views": 1848,
+    "avg_payout": 2.01,
+    "updated_at": "2026-12-12T13:42:58.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=i_qU7z67u3A",
@@ -114,6 +114,7 @@
     "https://x.com/onrulli_/status/2131485860516286821",
     "https://www.youtube.com/watch?v=rkmErSdo3DI",
     "https://www.tiktok.com/@fightgamehls_/video/7717351432109690126",
+    "https://www.youtube.com/watch?v=Qq1QTCWTZYA",
     "https://x.com/jxtgolden/status/2130456356033544341",
     "https://www.youtube.com/watch?v=Y1h3Ye_cxJo"
   ],
