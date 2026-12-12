@@ -53,7 +53,7 @@
   },
   "budget": {
     "total": 20000.0,
-    "remaining": 18872.34,
+    "remaining": 18694.59,
     "currency": "USD",
     "updated_at": "2026-12-12"
   },
@@ -83,12 +83,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 91,
-    "total_views": 509706,
-    "creators": 26,
-    "avg_views": 5601,
-    "avg_payout": 12.39,
-    "updated_at": "2026-12-12T19:32:58.000Z"
+    "approved": 95,
+    "total_views": 603678,
+    "creators": 28,
+    "avg_views": 6355,
+    "avg_payout": 13.74,
+    "updated_at": "2026-12-12T22:28:10.000Z"
   },
   "references": [
     "https://www.tiktok.com/@toylarper/video/7718242159471660301",
