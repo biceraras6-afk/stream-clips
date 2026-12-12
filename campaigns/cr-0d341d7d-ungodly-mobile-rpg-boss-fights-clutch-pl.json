@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1300.93,
+    "remaining": 1300.89,
     "currency": "USD",
     "updated_at": "2026-12-12"
   },
@@ -105,11 +105,11 @@
   },
   "stats": {
     "approved": 1179,
-    "total_views": 467194,
+    "total_views": 467576,
     "creators": 193,
-    "avg_views": 396,
+    "avg_views": 397,
     "avg_payout": 0.59,
-    "updated_at": "2026-12-12T01:57:58.000Z"
+    "updated_at": "2026-12-12T04:47:57.000Z"
   },
   "references": [
     "https://www.tiktok.com/@danielseaveyphilippines1/video/7709980811373612289"

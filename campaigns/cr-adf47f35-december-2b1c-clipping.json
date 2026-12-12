@@ -64,7 +64,7 @@
   },
   "budget": {
     "total": 5000.0,
-    "remaining": 2924.37,
+    "remaining": 2900.62,
     "currency": "USD",
     "updated_at": "2026-12-12"
   },
@@ -95,11 +95,11 @@
   "content_rules": {},
   "stats": {
     "approved": 113,
-    "total_views": 1996515,
+    "total_views": 2019786,
     "creators": 50,
-    "avg_views": 17668,
-    "avg_payout": 18.37,
-    "updated_at": "2026-12-12T01:58:02.000Z"
+    "avg_views": 17874,
+    "avg_payout": 18.58,
+    "updated_at": "2026-12-12T04:47:59.000Z"
   },
   "references": [
     "https://www.tiktok.com/@navycpid/video/7717573829467426081",
