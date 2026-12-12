@@ -27,7 +27,9 @@
   "links": null,
   "disclosure": null,
   "rules": {
-    "do": [],
+    "do": [
+      "Clip the moment worth replaying"
+    ],
     "dont": []
   },
   "overlays_allowed": null,
@@ -54,9 +56,9 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1034.75,
+    "remaining": 1300.93,
     "currency": "USD",
-    "updated_at": "2026-12-11"
+    "updated_at": "2026-12-12"
   },
   "deadline": null,
   "submission": {
@@ -71,7 +73,7 @@
   "notes": null,
   "captured_at": "2026-11-18",
   "cr_id": "0d341d7d-e390-4807-9149-9b5294dff3e6",
-  "guidelines": "$a7",
+  "guidelines": "$a6",
   "requires_application": true,
   "requirements": {
     "oauthRequired": null,
@@ -102,14 +104,16 @@
     }
   },
   "stats": {
-    "approved": 1124,
-    "total_views": 625044,
-    "creators": 175,
-    "avg_views": 556,
-    "avg_payout": 0.86,
-    "updated_at": "2026-12-11T16:53:03.000Z"
+    "approved": 1179,
+    "total_views": 467194,
+    "creators": 193,
+    "avg_views": 396,
+    "avg_payout": 0.59,
+    "updated_at": "2026-12-12T01:57:58.000Z"
   },
-  "references": [],
+  "references": [
+    "https://www.tiktok.com/@danielseaveyphilippines1/video/7709980811373612289"
+  ],
   "locked_references": 5,
   "launched_at": "2026-11-18T17:36:36.000Z",
   "flags": {
@@ -118,6 +122,6 @@
     "adult": false,
     "political": false
   },
-  "brief_hash": "957bab57630bb715",
+  "brief_hash": "550b0e84da614b78",
   "enriched": true
 }

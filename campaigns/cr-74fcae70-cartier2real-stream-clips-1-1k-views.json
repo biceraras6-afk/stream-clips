@@ -59,7 +59,7 @@
     "total": 1000.0,
     "remaining": 1000.0,
     "currency": "USD",
-    "updated_at": "2026-12-11"
+    "updated_at": "2026-12-12"
   },
   "deadline": null,
   "submission": {
@@ -92,7 +92,7 @@
     "creators": 0,
     "avg_views": null,
     "avg_payout": null,
-    "updated_at": "2026-12-11T00:02:57.000Z"
+    "updated_at": "2026-12-12T00:02:54.000Z"
   },
   "references": [],
   "locked_references": null,
