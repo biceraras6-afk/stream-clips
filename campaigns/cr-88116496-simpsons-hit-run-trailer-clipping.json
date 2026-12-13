@@ -1,0 +1,120 @@
+{
+  "id": "cr-88116496-simpsons-hit-run-trailer-clipping",
+  "title": "Simpsons Hit & Run Trailer Clipping",
+  "url": "https://contentrewards.com/c/campaigns/88116496-6a84-41ca-ac61-57657176a849",
+  "status": "open",
+  "brand": "Clipping Culture",
+  "streamer": null,
+  "category": "entertainment",
+  "language": null,
+  "description": "Clip the official Simpsons Hit & Run announcement trailer.\nPost the best moments as short clips.\nPost on TikTok, Instagram Reels, and YouTube Shorts.",
+  "source": {
+    "type": "vod",
+    "urls": [],
+    "permission_quote": "Clip the official Simpsons Hit & Run announcement trailer."
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Post the best moments as short clips",
+      "Post on TikTok, Instagram Reels, and YouTube Shorts"
+    ],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 0.0,
+    "min_payout": 2.0,
+    "max_payout_per_clip": 600.0,
+    "min_views": null,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 0.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 600.0
+      },
+      "instagram": {
+        "rate_per_1k": 0.0,
+        "min_payout": 1.5,
+        "max_payout_per_clip": 600.0
+      },
+      "youtube": {
+        "rate_per_1k": 0.0,
+        "min_payout": 2.0,
+        "max_payout_per_clip": 600.0
+      }
+    },
+    "geo_priced": true
+  },
+  "budget": {
+    "total": 16400.0,
+    "remaining": 13661.33,
+    "currency": "USD",
+    "updated_at": "2026-12-13"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-13",
+  "cr_id": "88116496-6a84-41ca-ac61-57657176a849",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 393,
+    "total_views": 3920387,
+    "creators": 38,
+    "avg_views": 9976,
+    "avg_payout": 6.97,
+    "updated_at": "2026-12-13T22:28:05.000Z"
+  },
+  "references": [
+    "https://www.instagram.com/reel/Dg3e8x9TRxi/",
+    "https://www.youtube.com/watch?v=hXmbtCiEprI",
+    "https://www.tiktok.com/@movie.xfan/video/7717940913103703310",
+    "https://www.instagram.com/reel/Dg4G6boJ6f7/",
+    "https://www.instagram.com/reel/Dg1vGclB1Xf/"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-11T03:59:01.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "47bf4db9e99a7a65",
+  "enriched": true
+}

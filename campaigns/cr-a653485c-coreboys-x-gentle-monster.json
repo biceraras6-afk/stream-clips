@@ -69,7 +69,7 @@
   },
   "budget": {
     "total": 80000.0,
-    "remaining": 78688.84,
+    "remaining": 78617.17,
     "currency": "USD",
     "updated_at": "2026-12-13"
   },
@@ -99,12 +99,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 50,
-    "total_views": 972962,
-    "creators": 40,
-    "avg_views": 19459,
-    "avg_payout": 26.22,
-    "updated_at": "2026-12-13T19:27:59.000Z"
+    "approved": 53,
+    "total_views": 996743,
+    "creators": 41,
+    "avg_views": 18806,
+    "avg_payout": 26.09,
+    "updated_at": "2026-12-13T22:28:05.000Z"
   },
   "references": [
     "https://www.tiktok.com/@wastedlive.tv/video/7718132173089328417",
