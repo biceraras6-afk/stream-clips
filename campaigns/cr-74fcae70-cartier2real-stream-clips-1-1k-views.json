@@ -1,19 +1,17 @@
 {
   "id": "cr-74fcae70-cartier2real-stream-clips-1-1k-views",
-  "title": "All Yo Friends – Cartier2Real Sound Campaign",
+  "title": "Cartier Music Sound Campaign – Pick Any of 5 Songs",
   "url": "https://contentrewards.com/c/campaigns/74fcae70-3739-42e7-b532-312582b1f15c",
   "status": "open",
   "brand": "Cartier2Real",
-  "streamer": "Cartier2Real",
+  "streamer": "Cartier",
   "category": "sound-campaign",
   "language": null,
-  "description": "Make a TikTok, Instagram Reel or YouTube Short using Cartier2Real's song \"All Yo Friends\" as your sound. Any idea works: dances, lip-syncs, trends, skits, friend-group videos. Get paid $1 per 1K views. Real, organic views only. Botted views will be rejected.",
+  "description": "Make a TikTok, Reel or YouTube Short using one of these songs by Cartier as your sound: \"All Yo Friends\", \"Robbery\", \"In This Room\", \"She Gotta\" or \"1 Night\". Any idea works: dances, lip-syncs, trends, skits, friend-group videos. $1 per 1K views. Organic views only.",
   "source": {
     "type": "vod",
-    "urls": [
-      "https://kick.com/cartier2real"
-    ],
-    "permission_quote": "Title: Cartier2Real Stream Clips – $1/1K views"
+    "urls": [],
+    "permission_quote": "Make a TikTok, Reel or YouTube Short using one of these songs by Cartier as your sound: \"All Yo Friends\", \"Robbery\", \"In This Room\", \"She Gotta\" or \"1 Night\"."
   },
   "platforms": [
     "instagram",
@@ -33,13 +31,11 @@
   "disclosure": null,
   "rules": {
     "do": [
-      "Use Cartier2Real's song 'All Yo Friends' as your sound",
-      "Post on TikTok, Instagram Reel, or YouTube Short",
-      "Get real, organic views"
+      "Use one of Cartier's songs: All Yo Friends, Robbery, In This Room, She Gotta, or 1 Night as your sound",
+      "Post on TikTok, Reel, or YouTube Short",
+      "Rely on organic views only"
     ],
-    "dont": [
-      "Use botted views"
-    ]
+    "dont": []
   },
   "overlays_allowed": null,
   "payment": {
@@ -110,7 +106,7 @@
   "references": [],
   "locked_references": null,
   "launched_at": "2026-11-17T12:24:45.000Z",
-  "brief_hash": "078d6d4d05847ba1",
+  "brief_hash": "283f67e4432a0c8c",
   "mention_text": "Live on Kick",
   "briefing_checked": true,
   "flags": {
