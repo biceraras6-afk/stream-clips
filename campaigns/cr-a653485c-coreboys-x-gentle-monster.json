@@ -1,0 +1,130 @@
+{
+  "id": "cr-a653485c-coreboys-x-gentle-monster",
+  "title": "CoreBoys x Gentle Monster",
+  "url": "https://contentrewards.com/c/campaigns/a653485c-cee6-491f-92ea-9dd089eb3de9",
+  "status": "open",
+  "brand": "Clip Farm",
+  "streamer": "Core Boys",
+  "category": "entertainment",
+  "language": null,
+  "description": "The Core Boys are going live from Gentle Monster's new store in LA with their new Intelligent Eyewear collection. All six of them, on their own channels, at the same time. Clip their reactions to the eyewear. Show the internet what it does. You earn money for every view.",
+  "source": {
+    "type": "stream",
+    "urls": [],
+    "permission_quote": "Clip their reactions to the eyewear."
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+  ],
+  "format": {
+    "min_seconds": null,
+    "max_seconds": null,
+    "aspect": null
+  },
+  "required_tags": null,
+  "hashtags": null,
+  "links": null,
+  "disclosure": null,
+  "rules": {
+    "do": [
+      "Clip their reactions to the eyewear",
+      "Show the internet what it does"
+    ],
+    "dont": []
+  },
+  "overlays_allowed": null,
+  "payment": {
+    "model": "cpm",
+    "amount_per_post": null,
+    "rate_per_1k": 1.25,
+    "min_payout": 2.5,
+    "max_payout_per_clip": 750.0,
+    "min_views": 2000,
+    "per_platform": {
+      "tiktok": {
+        "rate_per_1k": 1.25,
+        "min_payout": 2.5,
+        "max_payout_per_clip": 750.0
+      },
+      "instagram": {
+        "rate_per_1k": 1.25,
+        "min_payout": 2.5,
+        "max_payout_per_clip": 750.0
+      },
+      "youtube": {
+        "rate_per_1k": 1.25,
+        "min_payout": 3.75,
+        "max_payout_per_clip": 750.0
+      },
+      "x": {
+        "rate_per_1k": 1.25,
+        "min_payout": 1.25,
+        "max_payout_per_clip": 750.0
+      }
+    },
+    "geo_priced": false
+  },
+  "budget": {
+    "total": 80000.0,
+    "remaining": 78688.84,
+    "currency": "USD",
+    "updated_at": "2026-12-13"
+  },
+  "deadline": null,
+  "submission": {
+    "method": "manual",
+    "window_minutes": 30
+  },
+  "requires_connected_account": null,
+  "prepost_review": false,
+  "joined": false,
+  "verified": null,
+  "est_views": null,
+  "notes": null,
+  "captured_at": "2026-12-13",
+  "cr_id": "a653485c-cee6-491f-92ea-9dd089eb3de9",
+  "guidelines": "",
+  "requires_application": false,
+  "requirements": {
+    "oauthRequired": null,
+    "oauthPlatforms": null,
+    "linkInBio": null,
+    "brandLogo": null,
+    "faceOnCamera": null,
+    "preApproval": false,
+    "draftCaptionRequired": null
+  },
+  "content_rules": {},
+  "stats": {
+    "approved": 50,
+    "total_views": 972962,
+    "creators": 40,
+    "avg_views": 19459,
+    "avg_payout": 26.22,
+    "updated_at": "2026-12-13T19:27:59.000Z"
+  },
+  "references": [
+    "https://www.tiktok.com/@wastedlive.tv/video/7718132173089328417",
+    "https://www.youtube.com/watch?v=3nIwDS4Qegc",
+    "https://www.youtube.com/watch?v=DyqJfiZgSX4",
+    "https://www.youtube.com/watch?v=BGhjPg8dFto",
+    "https://www.youtube.com/watch?v=GBGmrcxGoNE",
+    "https://www.youtube.com/watch?v=VtQ1deJkCOU",
+    "https://www.youtube.com/watch?v=F0owG_FOt4k",
+    "https://www.youtube.com/watch?v=c4s6p5sAygQ",
+    "https://www.youtube.com/watch?v=Z4qIDcYDAvo"
+  ],
+  "locked_references": null,
+  "launched_at": "2026-12-11T16:02:50.000Z",
+  "flags": {
+    "gambling": false,
+    "crypto": false,
+    "adult": false,
+    "political": false
+  },
+  "brief_hash": "e75b897465fd9e7d",
+  "enriched": true
+}

@@ -71,7 +71,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1453.6,
+    "remaining": 1449.65,
     "currency": "USD",
     "updated_at": "2026-12-13"
   },
@@ -102,11 +102,11 @@
   "content_rules": {},
   "stats": {
     "approved": 303,
-    "total_views": 502618,
+    "total_views": 506352,
     "creators": 165,
-    "avg_views": 1659,
-    "avg_payout": 1.8,
-    "updated_at": "2026-12-13T16:22:58.000Z"
+    "avg_views": 1671,
+    "avg_payout": 1.82,
+    "updated_at": "2026-12-13T19:33:01.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=WqjWFEijVq0",
@@ -114,9 +114,9 @@
     "https://www.instagram.com/reel/DgrrmSKh84K/",
     "https://www.youtube.com/watch?v=rkmErSdo3DI",
     "https://www.youtube.com/watch?v=Qq1QTCWTZYA",
+    "https://x.com/DhairyaPratap30/status/2131551679275569590",
     "https://www.tiktok.com/@fightgamehls_/video/7717351432109690126",
     "https://x.com/kudosghostl/status/2130251248645362062",
-    "https://x.com/DhairyaPratap30/status/2131551679275569590",
     "https://www.youtube.com/watch?v=0keZGaNR26U"
   ],
   "locked_references": null,
