@@ -71,7 +71,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1581.85,
+    "remaining": 1485.43,
     "currency": "USD",
     "updated_at": "2026-12-13"
   },
@@ -101,12 +101,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 186,
-    "total_views": 384403,
-    "creators": 102,
-    "avg_views": 2067,
-    "avg_payout": 2.25,
-    "updated_at": "2026-12-13T05:18:07.000Z"
+    "approved": 247,
+    "total_views": 472670,
+    "creators": 141,
+    "avg_views": 1914,
+    "avg_payout": 2.08,
+    "updated_at": "2026-12-13T08:18:04.000Z"
   },
   "references": [
     "https://x.com/onrulli_/status/2131673909640454258",
