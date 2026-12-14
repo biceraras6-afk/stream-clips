@@ -69,7 +69,7 @@
   },
   "budget": {
     "total": 80000.0,
-    "remaining": 77936.43,
+    "remaining": 76995.65,
     "currency": "USD",
     "updated_at": "2026-12-14"
   },
@@ -99,22 +99,22 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 88,
-    "total_views": 1533361,
-    "creators": 59,
-    "avg_views": 17425,
-    "avg_payout": 23.45,
-    "updated_at": "2026-12-14T02:08:02.000Z"
+    "approved": 134,
+    "total_views": 2231055,
+    "creators": 86,
+    "avg_views": 16650,
+    "avg_payout": 22.42,
+    "updated_at": "2026-12-14T05:08:02.000Z"
   },
   "references": [
     "https://www.tiktok.com/@wastedlive.tv/video/7718132173089328417",
     "https://www.youtube.com/watch?v=3nIwDS4Qegc",
     "https://www.youtube.com/watch?v=DyqJfiZgSX4",
     "https://www.youtube.com/watch?v=BGhjPg8dFto",
-    "https://www.youtube.com/watch?v=GBGmrcxGoNE",
-    "https://www.youtube.com/watch?v=VtQ1deJkCOU",
-    "https://www.youtube.com/watch?v=_TiI1CcpyTo",
-    "https://www.youtube.com/watch?v=F0owG_FOt4k"
+    "https://www.youtube.com/watch?v=vPwVErsSdwc",
+    "https://www.youtube.com/watch?v=YyJbsgIW-2I",
+    "https://www.youtube.com/watch?v=bXxOfjCTrIk",
+    "https://www.youtube.com/watch?v=GBGmrcxGoNE"
   ],
   "locked_references": null,
   "launched_at": "2026-12-11T16:02:50.000Z",

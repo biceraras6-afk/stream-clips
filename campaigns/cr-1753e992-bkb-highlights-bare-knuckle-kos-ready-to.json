@@ -71,7 +71,7 @@
   },
   "budget": {
     "total": 2000.0,
-    "remaining": 1363.74,
+    "remaining": 1331.46,
     "currency": "USD",
     "updated_at": "2026-12-14"
   },
@@ -101,22 +101,22 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 354,
-    "total_views": 585462,
-    "creators": 188,
-    "avg_views": 1654,
-    "avg_payout": 1.8,
-    "updated_at": "2026-12-14T02:08:02.000Z"
+    "approved": 373,
+    "total_views": 612164,
+    "creators": 194,
+    "avg_views": 1641,
+    "avg_payout": 1.79,
+    "updated_at": "2026-12-14T05:08:00.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=WqjWFEijVq0",
     "https://www.youtube.com/watch?v=i_qU7z67u3A",
     "https://www.instagram.com/reel/DgrrmSKh84K/",
+    "https://www.youtube.com/watch?v=1g0g8Ad_20U",
     "https://www.youtube.com/watch?v=rkmErSdo3DI",
     "https://www.youtube.com/watch?v=Qq1QTCWTZYA",
     "https://x.com/kudosghostl/status/2130251248645362062",
-    "https://x.com/DhairyaPratap30/status/2131551679275569590",
-    "https://www.youtube.com/watch?v=1g0g8Ad_20U"
+    "https://x.com/DhairyaPratap30/status/2131551679275569590"
   ],
   "locked_references": null,
   "launched_at": "2026-12-06T18:20:27.000Z",
