@@ -73,7 +73,7 @@
     "total": 30000.0,
     "remaining": 30000.0,
     "currency": "USD",
-    "updated_at": "2026-12-13"
+    "updated_at": "2026-12-14"
   },
   "deadline": null,
   "submission": {
@@ -101,22 +101,20 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 477,
-    "total_views": 5996085,
-    "creators": 216,
-    "avg_views": 12570,
+    "approved": 659,
+    "total_views": 9101861,
+    "creators": 265,
+    "avg_views": 13812,
     "avg_payout": 0.0,
-    "updated_at": "2026-12-13T22:28:03.000Z"
+    "updated_at": "2026-12-14T02:08:01.000Z"
   },
   "references": [
     "https://www.tiktok.com/@vortex_clips00/video/7718457559102917910",
+    "https://www.tiktok.com/@m3lgtheworld/video/7718897086304980246",
     "https://x.com/shawtymistletoe/status/2131782333384851513",
     "https://x.com/StableUpdates/status/2131865543921864962",
     "https://x.com/StableRonaldoHQ/status/2131868539762122903",
-    "https://www.youtube.com/watch?v=3tJh0FJYRS8",
-    "https://x.com/ilysalt/status/2131895891661660358",
-    "https://x.com/lvlpt1/status/2131424857007013918",
-    "https://www.tiktok.com/@respawnroom.tt/video/7718805921102712078"
+    "https://www.youtube.com/watch?v=3tJh0FJYRS8"
   ],
   "locked_references": null,
   "launched_at": "2026-12-11T15:59:01.000Z",

@@ -53,9 +53,9 @@
   },
   "budget": {
     "total": 20000.0,
-    "remaining": 17416.17,
+    "remaining": 17353.8,
     "currency": "USD",
-    "updated_at": "2026-12-13"
+    "updated_at": "2026-12-14"
   },
   "deadline": null,
   "submission": {
@@ -84,11 +84,11 @@
   "content_rules": {},
   "stats": {
     "approved": 131,
-    "total_views": 1302425,
+    "total_views": 1330456,
     "creators": 37,
-    "avg_views": 9942,
-    "avg_payout": 19.72,
-    "updated_at": "2026-12-13T22:28:03.000Z"
+    "avg_views": 10156,
+    "avg_payout": 20.2,
+    "updated_at": "2026-12-14T02:03:02.000Z"
   },
   "references": [
     "https://www.tiktok.com/@nooknooksdaily1/video/7718413923329854734",
