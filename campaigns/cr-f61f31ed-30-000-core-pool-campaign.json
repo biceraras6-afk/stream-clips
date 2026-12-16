@@ -73,7 +73,7 @@
     "total": 30000.0,
     "remaining": 30000.0,
     "currency": "USD",
-    "updated_at": "2026-12-15"
+    "updated_at": "2026-12-16"
   },
   "deadline": null,
   "submission": {
@@ -101,20 +101,20 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 2366,
-    "total_views": 46489594,
-    "creators": 560,
-    "avg_views": 19649,
+    "approved": 2813,
+    "total_views": 57762660,
+    "creators": 619,
+    "avg_views": 20534,
     "avg_payout": 0.0,
-    "updated_at": "2026-12-15T23:23:08.000Z"
+    "updated_at": "2026-12-16T11:48:02.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=3tJh0FJYRS8",
     "https://www.tiktok.com/@m3lgtheworld/video/7718897086304980246",
-    "https://www.tiktok.com/@vortex_clips00/video/7718457559102917910",
     "https://www.tiktok.com/@mmxclips0/video/7719308886448049441",
-    "https://www.tiktok.com/@morizplug/video/7718707611415088397",
+    "https://www.tiktok.com/@vortex_clips00/video/7718457559102917910",
     "https://www.youtube.com/watch?v=x6P9GeBhQwk",
+    "https://www.tiktok.com/@morizplug/video/7718707611415088397",
     "https://x.com/shawtymistletoe/status/2131782333384851513"
   ],
   "locked_references": null,
