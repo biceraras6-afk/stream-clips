@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 7333.24,
-    "remaining": 5862.92,
+    "remaining": 5854.34,
     "currency": "USD",
     "updated_at": "2026-12-17"
   },
@@ -87,11 +87,11 @@
   "content_rules": {},
   "stats": {
     "approved": 36,
-    "total_views": 725921,
+    "total_views": 730226,
     "creators": 21,
-    "avg_views": 20164,
-    "avg_payout": 40.84,
-    "updated_at": "2026-12-17T17:52:58.000Z"
+    "avg_views": 20284,
+    "avg_payout": 41.08,
+    "updated_at": "2026-12-17T22:12:59.000Z"
   },
   "references": [
     "https://www.tiktok.com/@xavier.country1/video/7716625702522490142",
