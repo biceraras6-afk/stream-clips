@@ -62,7 +62,7 @@
   },
   "budget": {
     "total": 5000.0,
-    "remaining": 4163.28,
+    "remaining": 4163.22,
     "currency": "USD",
     "updated_at": "2026-12-19"
   },
@@ -93,11 +93,11 @@
   "content_rules": {},
   "stats": {
     "approved": 304,
-    "total_views": 764824,
+    "total_views": 764881,
     "creators": 21,
     "avg_views": 2516,
     "avg_payout": 2.75,
-    "updated_at": "2026-12-19T17:02:57.000Z"
+    "updated_at": "2026-12-19T21:08:01.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=AQt5u0zogtk",

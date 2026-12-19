@@ -62,7 +62,7 @@
   },
   "budget": {
     "total": 1500.0,
-    "remaining": 1209.31,
+    "remaining": 1172.34,
     "currency": "USD",
     "updated_at": "2026-12-19"
   },
@@ -92,12 +92,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 38,
-    "total_views": 656769,
+    "approved": 41,
+    "total_views": 750148,
     "creators": 21,
-    "avg_views": 17283,
-    "avg_payout": 7.65,
-    "updated_at": "2026-12-19T17:08:00.000Z"
+    "avg_views": 18296,
+    "avg_payout": 7.99,
+    "updated_at": "2026-12-19T21:28:01.000Z"
   },
   "references": [
     "https://x.com/Rudrahirivxk/status/2133897447487496550",
