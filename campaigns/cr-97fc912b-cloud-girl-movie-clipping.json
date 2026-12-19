@@ -55,10 +55,10 @@
     "geo_priced": false
   },
   "budget": {
-    "total": 7333.24,
-    "remaining": 4080.68,
+    "total": 27333.24,
+    "remaining": 22420.0,
     "currency": "USD",
-    "updated_at": "2026-12-18"
+    "updated_at": "2026-12-19"
   },
   "deadline": null,
   "submission": {
@@ -86,21 +86,18 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 43,
-    "total_views": 3483038,
-    "creators": 23,
-    "avg_views": 81001,
-    "avg_payout": 75.64,
-    "updated_at": "2026-12-18T12:52:57.000Z"
+    "approved": 72,
+    "total_views": 4637087,
+    "creators": 34,
+    "avg_views": 64404,
+    "avg_payout": 68.24,
+    "updated_at": "2026-12-19T09:18:00.000Z"
   },
   "references": [
     "https://www.tiktok.com/@clipping.syndicate/video/7719678477787581727",
     "https://www.tiktok.com/@xavier.country1/video/7719687368755711263",
-    "https://www.tiktok.com/@jeyjeygg16/video/7719101554497817886",
-    "https://www.tiktok.com/@nex.vybz/video/7718459477212630278",
-    "https://www.tiktok.com/@the.clip.district18/video/7717040880179350797",
-    "https://www.tiktok.com/@sypherreplayhub/video/7717723810392247570",
-    "https://www.tiktok.com/@realfrontrow/video/7716648206083312917"
+    "https://www.tiktok.com/@filmcuts.02/video/7719768962317208862",
+    "https://www.tiktok.com/@nex.vybz/video/7718459477212630278"
   ],
   "locked_references": null,
   "launched_at": "2026-12-07T13:25:50.000Z",
