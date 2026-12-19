@@ -53,9 +53,9 @@
   },
   "budget": {
     "total": 20000.0,
-    "remaining": 13648.64,
+    "remaining": 13522.75,
     "currency": "USD",
-    "updated_at": "2026-12-18"
+    "updated_at": "2026-12-19"
   },
   "deadline": null,
   "submission": {
@@ -84,17 +84,16 @@
   "content_rules": {},
   "stats": {
     "approved": 327,
-    "total_views": 3072226,
+    "total_views": 3122270,
     "creators": 63,
-    "avg_views": 9395,
-    "avg_payout": 19.42,
-    "updated_at": "2026-12-18T19:47:59.000Z"
+    "avg_views": 9548,
+    "avg_payout": 19.81,
+    "updated_at": "2026-12-19T00:38:00.000Z"
   },
   "references": [
     "https://www.tiktok.com/@nooknooksdaily1/video/7718413923329854734",
     "https://www.tiktok.com/@toylarper/video/7718242159471660301",
-    "https://www.tiktok.com/@nobleman.13/video/7719538262448311558",
-    "https://www.tiktok.com/@toyrevealclub/video/7719491652376808707"
+    "https://www.tiktok.com/@nobleman.13/video/7719538262448311558"
   ],
   "locked_references": null,
   "launched_at": "2026-12-01T15:13:32.000Z",

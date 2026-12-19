@@ -56,9 +56,9 @@
   },
   "budget": {
     "total": 12500.0,
-    "remaining": 10151.03,
+    "remaining": 10022.59,
     "currency": "USD",
-    "updated_at": "2026-12-18"
+    "updated_at": "2026-12-19"
   },
   "deadline": null,
   "submission": {
@@ -86,12 +86,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 3584,
-    "total_views": 1459732,
-    "creators": 777,
-    "avg_views": 407,
-    "avg_payout": 0.66,
-    "updated_at": "2026-12-18T19:47:58.000Z"
+    "approved": 3588,
+    "total_views": 1508735,
+    "creators": 781,
+    "avg_views": 420,
+    "avg_payout": 0.69,
+    "updated_at": "2026-12-19T00:37:59.000Z"
   },
   "references": [
     "https://www.tiktok.com/@vipstudios1/video/7719652921821973768"
