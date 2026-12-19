@@ -56,7 +56,7 @@
   },
   "budget": {
     "total": 27333.24,
-    "remaining": 22420.0,
+    "remaining": 22204.42,
     "currency": "USD",
     "updated_at": "2026-12-19"
   },
@@ -86,12 +86,12 @@
   },
   "content_rules": {},
   "stats": {
-    "approved": 72,
-    "total_views": 4637087,
+    "approved": 76,
+    "total_views": 4834649,
     "creators": 34,
-    "avg_views": 64404,
-    "avg_payout": 68.24,
-    "updated_at": "2026-12-19T09:18:00.000Z"
+    "avg_views": 63614,
+    "avg_payout": 67.48,
+    "updated_at": "2026-12-19T17:13:01.000Z"
   },
   "references": [
     "https://www.tiktok.com/@clipping.syndicate/video/7719678477787581727",

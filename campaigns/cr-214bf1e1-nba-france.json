@@ -49,7 +49,7 @@
   },
   "budget": {
     "total": 10000.0,
-    "remaining": 7852.51,
+    "remaining": 7810.51,
     "currency": "USD",
     "updated_at": "2026-12-19"
   },
@@ -80,19 +80,19 @@
   "content_rules": {},
   "stats": {
     "approved": 302,
-    "total_views": 2069677,
+    "total_views": 2108458,
     "creators": 86,
-    "avg_views": 6853,
-    "avg_payout": 7.11,
-    "updated_at": "2026-12-19T09:23:00.000Z"
+    "avg_views": 6982,
+    "avg_payout": 7.25,
+    "updated_at": "2026-12-19T17:08:03.000Z"
   },
   "references": [
     "https://www.youtube.com/watch?v=u1kutdV5vU4",
     "https://www.youtube.com/watch?v=Y9o-jrBAGNo",
     "https://www.youtube.com/watch?v=NWLUdpYAvRo",
+    "https://www.tiktok.com/@nba.frenchfans/video/7720736169075428641",
     "https://www.youtube.com/watch?v=7IVd4tD3u1Q",
-    "https://www.youtube.com/watch?v=DwuaoNyIIfs",
-    "https://www.youtube.com/watch?v=zQO5pBYGh1w"
+    "https://www.youtube.com/watch?v=DwuaoNyIIfs"
   ],
   "locked_references": null,
   "launched_at": "2026-11-24T21:40:44.000Z",
